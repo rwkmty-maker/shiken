@@ -23,5 +23,5 @@ jobs:
       - run: bash iphone/run.sh
       - if: always()
         run: |
-          B=out-iphone-$(echo "$DEV" | tr -cd 'A-Za-z0-9'); mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=mac -c user.email=mac@example.invalid commit -qm kekka
+          B=out-iphone-$(echo "$DEV" | tr -cd 'A-Za-z0-9')-$OS; mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=mac -c user.email=mac@example.invalid commit -qm kekka
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"
