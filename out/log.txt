@@ -1,0 +1,132 @@
+26.7.3
+Xcode 26.6
+iOS26.5_iPhone_17_Pro http://localhost:8000/ja/
+KEKKA hon at 0 実 7.994961977005005
+KEKKA hon tree Nederlands | Română | Français | Español | Português | Cebuano | Русский | हिन्दी | සිංහල | བོད་ཡིག | 简体中文 | 繁體中文 | မြန်မာဘာသာ | اللغة العربية | 한국어 | বাংলা ভাষা | नेपाली भाषा | ភាសាខ្មែរ | ພາສາລາວ | தமிழ் | മലയാളം | Filipino | Basa Bali | ［pdf］ | 英語 | タイ語 | インドネシア語 | ドイツ語 | ベトナム語 | オランダ語 | ルーマニア語 | フランス語 | スペイン語 | ポルトガル語 | セブアノ語 | ロシア語 | ヒンディー語 | シンハラ語 | チベット語 | 簡体字中国語 | 繁体字中国語 | ミャンマー語 | アラビア語 | 韓国語 | ベンガル語 | ネパール語 | クメール語 | ラオス語 | タミル語 | マラヤーラム語 | フィリピノ語 | バリ語 | ［絵本］ | © 小松 裕一郎 Yuichiro Komatsu | rev.340 | ページの先頭へ | 戻る | ページメニュー | 更新 | さらに表示
+KEKKA hon tap any 本 (77.0, 76.0, 46.0, 42.0)
+KEKKA hon at 3 実 3.4099299907684326
+KEKKA hon at 1.6 実 1.7686200141906738
+KEKKA hon tap button 印刷 (206.0, 15.0, 43.0, 38.0)
+KEKKA hon at 1 実 1.1958839893341064
+KEKKA hon at 0.8 実 0.9848929643630981
+KEKKA hon at 2.5 実 2.683899998664856
+KEKKA hon tap button 共有 (298.0, -47.0, 43.0, 38.0)
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:21: error: -[UI.T testSteps] : Failed to not hittable: Button, {{298.0, -47.0}, {43.0, 38.0}}, label: '共有'
+KEKKA ehon tap any 絵本 (189.0, 124.0, 46.0, 42.0)
+KEKKA ehon at 3 実 3.406358003616333
+KEKKA ehon at 1.8 実 2.2663869857788086
+KEKKA ehon tap button 横にすると、大きく読めます 無い
+KEKKA ehon at 2.5 実 43.54486906528473
+KEKKA ehon tap button メニュー (134.0, 341.0, 91.0, 34.0)
+KEKKA ehon at 0.8 実 1.1062639951705933
+KEKKA ehon tap button 共有 (298.0, 119.0, 43.0, 38.0)
+KEKKA ehon at 1 実 1.382280945777893
+KEKKA ehon at 0.8 実 1.0843169689178467
+KEKKA shashin tap button 共有 (24.0, 135.0, 42.0, 38.0)
+KEKKA shashin at 1 実 1.3277549743652344
+KEKKA shashin tap any 全部入りhtml (62.0, 200.0, 89.0, 23.0)
+KEKKA shashin tap any 心の正体(画像) 無い
+KEKKA shashin tap any 絵本(画像) 無い
+KEKKA shashin at 0.6 実 97.79337501525879
+KEKKA shashin tap button 共有 (20.0, 399.0, 194.0, 44.0)
+KEKKA shashin at 5 実 5.345787048339844
+KEKKA shashin at 45 実 45.31150209903717
+KEKKA shashin tree සිංහල | བོད་ཡིག | 简体中文 | 繁體中文 | မြန်မာဘာသာ | اللغة العربية | 한국어 | বাংলা ভাষা | नेपाली भाषा | ភាសាខ្មែរ | ພາສາລາວ | தமிழ் | മലയാളം | Filipino | Basa Bali | ［pdf］ | 英語 | タイ語 | インドネシア語 | ドイツ語 | ベトナム語 | オランダ語 | ルーマニア語 | フランス語 | スペイン語 | ポルトガル語 | セブアノ語 | ロシア語 | ヒンディー語 | シンハラ語 | チベット語 | 簡体字中国語 | 繁体字中国語 | ミャンマー語 | アラビア語 | 韓国語 | ベンガル語 | ネパール語 | クメール語 | ラオス語 | タミル語 | マラヤーラム語 | フィリピノ語 | バリ語 | ［絵本］ | © 小松 裕一郎 Yuichiro Komatsu | rev.340 | ページの先頭へ | 全部入りhtml | 心の正体 (PDF) | 心の正体 | (PDF) | 心の正体 (画像) | (画像) | 絵本 (PDF) | 絵本 (画像) | 戻る | ページメニュー | 更新 | さらに表示
+KEKKA shashin maybe button 画像 ✓ 無い
+KEKKA shashin at 4 実 57.619253039360046
+KEKKA shashin sheet Save |保存 無い
+KEKKA shashin at 3 実 3.365562915802002
+KEKKA shashin at 20 実 20.319568991661072
+KEKKA shashin at 6 実 6.289602994918823
+KEKKA shashin at 9 実 9.502341032028198
+写真 0 枚
+撮った日時の順 []
+足した順 []
+KEKKA insatsu tap button 印刷 (68.0, 135.0, 42.0, 38.0)
+KEKKA insatsu at 1 実 1.3262410163879395
+KEKKA insatsu tap any 絵本 (106.0, 240.0, 30.0, 23.0)
+KEKKA insatsu at 0.5 実 0.7640548944473267
+KEKKA insatsu tap button 印刷 (64.0, 279.0, 194.0, 44.0)
+KEKKA insatsu at 6 実 6.254637956619263
+KEKKA insatsu at 25 実 25.310399889945984
+KEKKA insatsu tree 閉じる | オプション | 共有 | プリント | プリンタ | プリンタが選択されていません | chevron | 減らす | 増やす | 部数 | 範囲 | ページ1〜52 | 用紙サイズ | A4 | レイアウト | 1ページ/枚 | 1 / 52ページ  | 2 / 52ページ 
+KEKKA insatsu esc 閉じる
+KEKKA insatsu at 2 実 2.1954129934310913
+KEKKA a_ue at 1 実 5.0486741065979
+KEKKA a_ue tap link ページの末尾へ (357.0, 130.0, 14.0, 22.0)
+KEKKA a_ue at 2.5 実 2.7721740007400513
+KEKKA a_ue tap link ページの先頭へ (357.0, 130.0, 14.0, 22.0)
+KEKKA a_ue at 2 実 2.3622230291366577
+KEKKA a_ue tap button 共有 (24.0, 135.0, 42.0, 38.0)
+KEKKA a_ue at 1 実 1.3158400058746338
+KEKKA a_ue at 0.5 実 0.7706910371780396
+KEKKA a_ue tap button 印刷 (68.0, 135.0, 42.0, 38.0)
+KEKKA a_ue at 1 実 1.2634049654006958
+KEKKA a_ue at 2.5 実 2.9979430437088013
+KEKKA a_ue tap button 共有 (86.0, 183.0, 42.0, 38.0)
+KEKKA a_ue at 1 実 1.3859220743179321
+KEKKA a_ue tap link ページの末尾へ (767.0, 178.0, 14.0, 22.0)
+KEKKA a_ue at 2.5 実 2.730531930923462
+KEKKA a_ue at 2 実 2.246595025062561
+KEKKA b_hon tap any 本 (77.0, 76.0, 46.0, 42.0)
+KEKKA b_hon at 0.6 実 1.4227969646453857
+KEKKA b_hon at 3 実 3.459648013114929
+KEKKA b_hon at 1.8 実 2.0383540391921997
+KEKKA b_hon maybe button メニュー (10.0, 739.0, 91.0, 34.0)
+KEKKA b_hon at 0.6 実 0.8417379856109619
+KEKKA b_hon tap button 共有 (162.0, 71.0, 43.0, 38.0)
+KEKKA b_hon at 1 実 1.1878889799118042
+KEKKA b_hon at 0.5 実 0.6813091039657593
+KEKKA b_hon maybe button メニュー (10.0, 739.0, 91.0, 34.0)
+KEKKA b_hon tap button 印刷 (206.0, 71.0, 43.0, 38.0)
+KEKKA b_hon at 1 実 1.2166450023651123
+KEKKA b_hon maybe button メニュー (10.0, 739.0, 91.0, 34.0)
+KEKKA b_hon tap button 目次 (12.0, 730.0, 44.0, 40.0)
+KEKKA b_hon at 1.2 実 1.4874379634857178
+KEKKA b_hon tap button 目次 (12.0, 730.0, 44.0, 40.0)
+KEKKA b_hon at 2 実 2.284420967102051
+KEKKA b_hon at 3 実 3.237977981567383
+KEKKA b_hon at 1.8 実 1.9837279319763184
+KEKKA b_hon maybe button メニュー (134.0, 341.0, 91.0, 34.0)
+KEKKA b_hon at 0.8 実 1.046064019203186
+KEKKA b_hon tap button 共有 (298.0, 9.0, 43.0, 38.0)
+KEKKA b_hon at 1 実 1.266403079032898
+KEKKA b_hon at 2 実 2.33781898021698
+KEKKA b_hon at 2.5 実 2.690424919128418
+KEKKA b_hon maybe button メニュー (10.0, 739.0, 91.0, 34.0)
+KEKKA b_hon tap any オリジナル (9.0, 69.0, 46.0, 42.0)
+KEKKA b_hon at 1.5 実 1.9911829233169556
+KEKKA c_ehon tap any 絵本 (127.0, 76.0, 46.0, 42.0)
+KEKKA c_ehon at 0.6 実 1.1738269329071045
+KEKKA c_ehon at 3 実 3.3924258947372437
+KEKKA c_ehon at 2 実 2.292091965675354
+KEKKA c_ehon tap button 共有 (162.0, 71.0, 43.0, 38.0)
+KEKKA c_ehon at 1 実 1.2682709693908691
+KEKKA c_ehon tap button 横にすると、大きく読めます (61.0, 609.0, 280.0, 58.0)
+KEKKA c_ehon at 2.5 実 2.8781410455703735
+KEKKA c_ehon at 2 実 2.286983013153076
+KEKKA c_ehon maybe button メニュー (7.0, 72.0, 34.0, 91.0)
+KEKKA c_ehon at 0.8 実 1.084078073501587
+KEKKA c_ehon tap button 共有 (355.0, 224.0, 38.0, 43.0)
+KEKKA c_ehon at 1 実 3.119385004043579
+KEKKA c_ehon at 0.8 実 1.0591909885406494
+KEKKA c_ehon maybe button メニュー (7.0, 72.0, 34.0, 91.0)
+KEKKA c_ehon tap button 全画面 無い
+KEKKA c_ehon at 2 実 41.096786975860596
+KEKKA c_ehon at 3 実 3.4179980754852295
+KEKKA c_ehon at 2 実 2.313202977180481
+KEKKA c_ehon at 2 実 2.3223029375076294
+KEKKA c_ehon at 2.5 実 2.83358895778656
+KEKKA d_yoko at 2.5 実 3.0638259649276733
+KEKKA d_yoko tap any 絵本 (189.0, 124.0, 46.0, 42.0)
+KEKKA d_yoko at 3.5 実 4.443871021270752
+KEKKA d_yoko at 2 実 2.435181975364685
+KEKKA d_yoko maybe button メニュー (134.0, 341.0, 91.0, 34.0)
+KEKKA d_yoko at 0.8 実 1.155513048171997
+KEKKA d_yoko tap any 本 (189.0, 117.0, 46.0, 42.0)
+KEKKA d_yoko at 3 実 3.3095909357070923
+KEKKA d_yoko at 1.8 実 2.0556769371032715
+KEKKA d_yoko at 2.5 実 2.736238956451416
+KEKKA d_yoko maybe button メニュー (10.0, 739.0, 91.0, 34.0)
+KEKKA d_yoko tap any Language (323.0, 70.0, 73.0, 40.0)
+KEKKA d_yoko at 1.5 実 1.7285630702972412
