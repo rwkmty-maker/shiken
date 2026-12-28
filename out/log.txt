@@ -1,0 +1,68 @@
+15.8.3
+Xcode 16.4
+iOS18.5_iPad_(A16) http://localhost:8000/ja/
+KEKKA chuuou at 100 実 100.32372188568115
+KEKKA chuuou at 100 実 100.33429098129272
+KEKKA chuuou at 1 実 1.1601879596710205
+KEKKA a_ue at 1 実 4.768630027770996
+KEKKA a_ue tap link ページの末尾へ 無い
+KEKKA a_ue at 2.5 実 47.92054903507233
+KEKKA a_ue tap link ページの先頭へ 無い
+KEKKA a_ue at 2 実 90.40066695213318
+KEKKA a_ue tap button 共有 無い
+KEKKA a_ue at 1 実 132.70128202438354
+KEKKA a_ue at 0.5 実 0.9085479974746704
+KEKKA a_ue tap button 印刷 無い
+KEKKA a_ue at 1 実 43.57890295982361
+KEKKA a_ue at 2.5 実 2.7232789993286133
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:19: error: -[UI.T testSteps] : Failed to determine hittability of "共有" Button: Activation point invalid and no suggested hit points based on element frame
+KEKKA b_hon tap any 本 無い
+KEKKA b_hon at 0.6 実 46.85540497303009
+KEKKA b_hon at 3 実 47.063164949417114
+KEKKA b_hon at 1.8 実 2.0075089931488037
+KEKKA b_hon maybe button メニュー 無い
+KEKKA b_hon at 0.6 実 6.263990998268127
+KEKKA b_hon tap button 共有 無い
+KEKKA b_hon at 1 実 48.661713004112244
+KEKKA b_hon at 0.5 実 0.7043269872665405
+KEKKA b_hon maybe button メニュー 無い
+KEKKA b_hon tap button 印刷 無い
+KEKKA b_hon at 1 実 46.133477091789246
+KEKKA b_hon maybe button メニュー 無い
+KEKKA b_hon tap button 目次 無い
+KEKKA b_hon at 1.2 実 46.28242909908295
+KEKKA b_hon tap button 目次 無い
+KEKKA b_hon at 2 実 2.1440179347991943
+KEKKA b_hon at 3 実 3.1688159704208374
+KEKKA b_hon at 1.8 実 1.9889750480651855
+KEKKA b_hon maybe button メニュー 無い
+KEKKA b_hon at 0.8 実 5.655360102653503
+KEKKA b_hon tap button 共有 無い
+KEKKA b_hon at 1 実 47.40855300426483
+KEKKA b_hon at 2 実 2.157868981361389
+KEKKA b_hon at 2.5 実 2.644263982772827
+KEKKA b_hon maybe button メニュー 無い
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:19: error: -[UI.T testSteps] : Failed to determine hittability of "オリジナル" Switch: Activation point invalid and no suggested hit points based on element frame
+KEKKA c_ehon tap any 絵本 無い
+KEKKA c_ehon at 0.6 実 45.27098095417023
+KEKKA c_ehon at 3 実 45.49535095691681
+KEKKA c_ehon at 2 実 2.1974120140075684
+KEKKA c_ehon tap button 共有 無い
+KEKKA c_ehon at 1 実 43.90962791442871
+KEKKA c_ehon tap button 横にすると、大きく読めます 無い
+KEKKA c_ehon at 2.5 実 42.156224966049194
+KEKKA c_ehon at 2 実 2.182410955429077
+KEKKA c_ehon maybe button メニュー 無い
+KEKKA c_ehon at 0.8 実 5.965723037719727
+KEKKA c_ehon tap button 共有 無い
+KEKKA c_ehon at 1 実 47.350221037864685
+KEKKA c_ehon at 0.8 実 0.9847719669342041
+KEKKA c_ehon maybe button メニュー 無い
+KEKKA c_ehon tap button 全画面 無い
+KEKKA c_ehon at 2 実 45.797096967697144
+KEKKA c_ehon at 3 実 3.214509963989258
+KEKKA c_ehon at 2 実 2.1740769147872925
+KEKKA c_ehon at 2 実 2.1406999826431274
+KEKKA c_ehon at 2.5 実 2.7534810304641724
+KEKKA d_yoko at 2.5 実 2.821663022041321
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:19: error: -[UI.T testSteps] : Failed to get matching snapshot: No matches found for first query match sequence: `Descendants matching type WebView` -> `Descendants matching type Any` -> `Elements matching predicate 'label == "絵本"'`, given input App element pid: 10411
