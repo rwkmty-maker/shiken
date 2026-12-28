@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>shirabe</title>
+<style>html,body{margin:0;background:#1b3f39}#f{position:fixed;inset:0;height:100dvh;box-sizing:border-box;border:4px solid #e0554a;color:#fff;font:600 15px/1.5 monospace;padding:8px;touch-action:pan-y;background:#2f5a52}
+#f button{font:600 15px sans-serif;padding:9px 12px;margin:3px}.m{position:absolute;top:0;left:0;width:1px;visibility:hidden}#sp{height:5000px}
+#pr{display:none}@media print{#f,#sp{display:none}#pr{display:block}#pr img{display:block;width:100%;page-break-after:always}}</style>
+<div id="f"><p id="log">S</p><button aria-label="ppage">page</button><button aria-label="popen">open</button><button aria-label="popen2">open2</button><button aria-label="pframe">frame</button><button aria-label="pimg">img</button><button aria-label="pshare">share</button><button aria-label="plong">long</button></div>
+<div class="m" id="s" style="height:100svh"></div><div class="m" id="l" style="height:100lvh"></div><div class="m" id="v" style="height:100dvh"></div><div id="pr"></div><div id="sp"></div>
+<script>
+const $=i=>document.getElementById(i),h=i=>Math.round($(i).getBoundingClientRect().height);let E='',B;
+function log(){const V=visualViewport,f=$('f').getBoundingClientRect();$('log').textContent=`S ih${innerHeight} iw${innerWidth} vv${Math.round(V.height)}+${Math.round(V.offsetTop)} svh${h('s')} lvh${h('l')} dvh${h('v')} f${Math.round(f.top)}..${Math.round(f.bottom)} sy${Math.round(scrollY)} scr${screen.width}x${screen.height} ${E}`}
+for(const t of['resize','scroll','orientationchange'])addEventListener(t,log);visualViewport.addEventListener('resize',log);setInterval(log,300);log();
+const err=n=>e=>{E+=' '+n+':'+(e&&e.name||e)+' '+(e&&e.message||'').slice(0,60);log()};addEventListener('beforeprint',()=>{E+=' BP';log()});addEventListener('afterprint',()=>{E+=' AP';log()});
+fetch('p.pdf').then(r=>r.blob()).then(b=>{B=new Blob([b],{type:'application/pdf'});E+=' ready';log()});
+const on=(n,f)=>document.querySelector(`[aria-label=${n}]`).addEventListener('click',()=>{try{f()}catch(e){err(n)(e)}});
+on('ppage',()=>print());
+const op=u=>{const w=open('','_blank');w.location.href=u;let n=0;const t=setInterval(()=>{n++;let r='';try{r=w.document&&w.document.readyState+' '+w.document.contentType}catch(e){r='x '+e.name}if(n===12){clearInterval(t);try{w.print();E+=' printed('+r+')'}catch(e){err('wprint '+r)(e)}log()}},250)};
+on('popen',()=>op(URL.createObjectURL(B)));on('popen2',()=>op('p.pdf'));
+on('pframe',()=>{const f=document.createElement('iframe');f.style.cssText='position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0';f.onload=()=>{try{f.contentWindow.focus();f.contentWindow.print();E+=' fprinted';log()}catch(e){err('f')(e)}};f.src=URL.createObjectURL(B);document.body.appendChild(f)});
+on('pimg',()=>{const P=$('pr');P.textContent='';for(let i=0;i<3;i++){const c=document.createElement('canvas');c.width=1240;c.height=1750;const g=c.getContext('2d');g.fillStyle='#eef1ec';g.fillRect(0,0,1240,1750);g.fillStyle='#17504a';g.font='200px sans-serif';g.fillText('IMG '+(i+1),200,500);const m=new Image;m.src=c.toDataURL('image/jpeg',.9);P.appendChild(m)}setTimeout(()=>print(),400)});
+on('pshare',()=>navigator.share({files:[new File([B],'本.pdf',{type:'application/pdf'})]}).then(()=>{E+=' shared';log()},err('share')));
+on('plong',()=>{setTimeout(()=>{try{print();E+=' late';log()}catch(e){err('late')(e)}},3000)});
+</script></html>

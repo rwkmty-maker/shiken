@@ -1,0 +1,27 @@
+name: iphone
+# iPhone・iPad の試験機（シミュレータ）の Safari でページを開き、画面を本当に触って撮る。結果は枝 out-iphone-<機械の名前> の out/
+on:
+  workflow_dispatch:
+    inputs:
+      devs: { description: "機械の名前（JSON の並び）", default: '["iPhone 17"]' }
+      kind: { description: "動きの並び（iphone/<名前>.sh）。空白で区切る", default: "hyouji r339" }
+      url: { description: "開くページ。http://localhost:8000/ なら枝 page の物", default: "http://localhost:8000/ja/" }
+      os: { description: "macos-26 か macos-15", default: "macos-26" }
+permissions: { contents: write }
+jobs:
+  t:
+    strategy: { fail-fast: false, matrix: { dev: "${{ fromJSON(inputs.devs) }}" } }
+    runs-on: ${{ inputs.os }}
+    timeout-minutes: 45
+    env: { U: "${{ inputs.url }}", OS: "${{ inputs.os }}", KIND: "${{ inputs.kind }}", DEV: "${{ matrix.dev }}" }
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          sudo systemsetup -settimezone Asia/Tokyo >/dev/null 2>&1; date
+          git clone -q --depth 1 -b page "https://github.com/${{ github.repository }}" /tmp/kp && cd /tmp/kp/page && (nohup python3 -m http.server 8000 >/tmp/http.txt 2>&1 &)
+          sleep 3; curl -sI http://localhost:8000/ja/ | head -1
+      - run: bash iphone/run.sh
+      - if: always()
+        run: |
+          B=out-iphone-$(echo "$DEV" | tr -cd 'A-Za-z0-9'); mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=mac -c user.email=mac@example.invalid commit -qm kekka
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"

@@ -1,0 +1,43 @@
+name: android
+# Android の試験機（エミュレーター）の Chrome でページを開き、画面を本当に触って撮る。結果は枝 out-android<名前> の out/
+on:
+  workflow_dispatch:
+    inputs:
+      kinds: { description: "動きの並び（android/<名前>.mjs）。JSON の並び。空は全部", default: '["","insatsu","hozon"]' }
+      url: { description: "開くページ", default: "http://localhost:8000/ja/" }
+      keep: { description: "1 なら、afterprint をページに届かせない（調べ用）", default: "" }
+permissions: { contents: write }
+jobs:
+  t:
+    strategy: { fail-fast: false, matrix: { kind: "${{ fromJSON(inputs.kinds) }}" } }
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env: { U: "${{ inputs.url }}", KIND: "${{ matrix.kind }}", KEEP: "${{ inputs.keep }}" }
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          git clone -q --depth 1 -b page "https://github.com/${{ github.repository }}" /tmp/kp && cd /tmp/kp/page && (nohup python3 -m http.server 8000 >/tmp/http.txt 2>&1 &)
+          sleep 3; curl -sI http://localhost:8000/ja/ | head -1
+      - uses: actions/setup-node@v7
+        with: { node-version: '22' }
+      - run: npm i --no-save playwright-core
+      - name: KVM を使える様に
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: ディスクの空きを作る
+        run: sudo rm -rf /usr/local/lib/android/sdk/ndk /opt/hostedtoolcache/CodeQL /usr/share/dotnet /opt/ghc; df -h /home
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          ram-size: 4096M
+          emulator-boot-timeout: 240
+          disable-animations: false
+          script: bash android/run.sh
+      - if: always()
+        run: |
+          mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b out-android$KIND; git add out; git -c user.name=a -c user.email=a@example.invalid commit -qm kekka
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out-android$KIND

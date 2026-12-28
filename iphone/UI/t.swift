@@ -1,0 +1,43 @@
+import XCTest
+/* 本物の Safari の画面を、本当にタップ・なぞりする。STEPS：「;」で区切った動きの並び（rev.334）
+     tap link|button|any 読み上げ名 ／ maybe（あれば押す）／ sheet 字|字（共有の窓の中）／ allow（許可の窓）／ app 印（ほかのアプリを前に）／ point 横 縦（0〜1 の場所をタップ）／ swipe left|right|up|down ／ pinch 倍率 ／ turn landscape|portrait ／ at 秒（前の動きからの秒で撮る）
+     log（ページの中の「S 」で始まる字を書き出す）／ tree（ページの外の、窓のボタンと字の名前を書き出す）／ esc（印刷・共有の窓を閉じる） */
+final class T: XCTestCase {
+  func testSteps() {
+    let env = ProcessInfo.processInfo.environment, tag = env["TAG"]!, out = env["OUT"]!
+    let s = XCUIApplication(bundleIdentifier: "com.apple.mobilesafari"); s.activate(); continueAfterFailure = true
+    var t = Date(), n = 0
+    let shot = { (m: String) in n += 1; try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: String(format: "\(out)/\(tag)_%02d_\(m).png", n))) }
+    let at = { (x: Double, y: Double) in s.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y)) }
+    for l in ["Close", "Dismiss", "close", "閉じる"] { let b = s.buttons[l].firstMatch; if b.exists && b.isHittable { b.tap(); sleep(1) } }
+    for step in env["STEPS"]!.split(separator: ";").map({ $0.trimmingCharacters(in: .whitespaces) }) {
+      let w = step.split(separator: " ", maxSplits: 2).map(String.init)
+      switch w[0] {
+      case "tap", "maybe":   // 同じ名前の物が重なっている時（読む画面・小窓の下の、元のページのボタン）は、押せる物のうち最後（一番上）を。maybe は、2秒待って無ければ何もしない
+        let q = w[1] == "any" ? s.webViews.descendants(matching: .any).matching(NSPredicate(format: "label == %@", w[2])) : (w[1] == "button" ? s.webViews.buttons : s.webViews.links).matching(NSPredicate(format: "label == %@", w[2]))
+        let ok = q.firstMatch.waitForExistence(timeout: w[0] == "maybe" ? 2 : 40); if !ok { print("KEKKA", tag, step, "無い"); if w[0] == "tap" { shot("nai") }; continue }
+        let el = q.allElementsBoundByIndex.last { $0.exists && $0.isHittable } ?? q.firstMatch; print("KEKKA", tag, step, "\(el.frame)")
+        // 画面の外の物は tap() が巻いてから押す。画面の中にあるのに「押せない」と出る時（前に開いたタブの物が重なる時）は、その場所をタップする
+        if el.isHittable || !s.frame.contains(el.frame) { el.tap() } else { let f = el.frame; s.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: f.midX - s.frame.minX, dy: f.midY - s.frame.minY)).tap() }
+        t = Date()
+      case "sheet":   // 共有の窓の中の、この字を含む物を押す（「|」でどれか）
+        var hit = false; for l in step.dropFirst(6).split(separator: "|") { for q in [s.cells, s.buttons] { let e = q.matching(NSPredicate(format: "label CONTAINS[c] %@", String(l))).firstMatch; if !hit && e.exists { e.tap(); hit = true; print("KEKKA", tag, "sheet", e.label) } } }; if !hit { print("KEKKA", tag, step, "無い"); shot("nai") }; t = Date()
+      case "allow":   // 機械が出す許可の窓
+        let b = XCUIApplication(bundleIdentifier: "com.apple.springboard"); for a in [b, s] { let al = a.alerts.firstMatch; if al.waitForExistence(timeout: 3) { print("KEKKA", tag, "alert", al.label, al.buttons.allElementsBoundByIndex.map { $0.label }); al.buttons.element(boundBy: al.buttons.count - 1).tap() } }; t = Date()
+      case "app": XCUIApplication(bundleIdentifier: w[1]).activate(); t = Date()
+      case "point": at(Double(w[1])!, Double(w[2])!).tap(); t = Date()
+      case "swipe": let (a, b) = w[1] == "left" ? (at(0.85, 0.55), at(0.15, 0.55)) : w[1] == "right" ? (at(0.15, 0.55), at(0.85, 0.55)) : w[1] == "up" ? (at(0.5, 0.75), at(0.5, 0.25)) : (at(0.5, 0.35), at(0.5, 0.8)); a.press(forDuration: 0.03, thenDragTo: b); t = Date()
+      case "pinch": s.webViews.firstMatch.pinch(withScale: Double(w[1])!, velocity: 2); t = Date()
+      case "turn": XCUIDevice.shared.orientation = w[1] == "landscape" ? .landscapeLeft : .portrait; t = Date()
+      case "at": let d = Double(w[1])! - Date().timeIntervalSince(t); if d > 0 { Thread.sleep(forTimeInterval: d) }; shot(w[1]); print("KEKKA", tag, step, "実", Date().timeIntervalSince(t))
+      case "log": for e in s.webViews.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'S '")).allElementsBoundByIndex where e.label.count > 9 { print("KEKKA", tag, "log", e.label) }
+      case "tree":   // 1つずつ聞くと、動いている画面では途中で物が消えて止まるので、写しを1枚とって読む
+        var all: [String] = []; func walk(_ e: XCUIElementSnapshot) { if [.button, .cell, .staticText, .navigationBar, .switch, .toggle, .checkBox].contains(e.elementType) && !e.label.isEmpty && !all.contains(e.label) { all.append(e.label) }; e.children.forEach(walk) }
+        if let q = try? s.snapshot() { walk(q) }; print("KEKKA", tag, "tree", all.suffix(60).joined(separator: " | "))
+      case "esc": for l in ["Cancel", "Close", "Done", "キャンセル", "閉じる", "close"] { let b = s.buttons[l].firstMatch; if b.exists && b.isHittable { b.tap(); print("KEKKA", tag, "esc", l); break } }; t = Date()
+      default: XCTFail(step)
+      }
+    }
+    XCUIDevice.shared.orientation = .portrait
+  }
+}

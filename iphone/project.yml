@@ -1,0 +1,8 @@
+name: Tap
+options: { bundleIdPrefix: dev.kokoro }
+settings: { base: { CODE_SIGNING_ALLOWED: "NO", SWIFT_VERSION: "5.0", GENERATE_INFOPLIST_FILE: "YES", IPHONEOS_DEPLOYMENT_TARGET: "17.0" } }
+targets:
+  App: { type: application, platform: iOS, sources: [App] }
+  UI: { type: bundle.ui-testing, platform: iOS, sources: [UI], dependencies: [ { target: App } ] }
+schemes:
+  UI: { build: { targets: { App: all, UI: all } }, test: { targets: [UI] } }
