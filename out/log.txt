@@ -1,0 +1,81 @@
+15.8.3
+Xcode 16.4
+iOS18.5_iPhone_SE_(3rd_generation) http://localhost:8000/ja/
+KEKKA a_ue at 1 実 4.355314016342163
+KEKKA a_ue tap link ページの末尾へ (330.0, 88.0, 14.0, 22.0)
+KEKKA a_ue at 2.5 実 2.5937799215316772
+KEKKA a_ue tap link ページの先頭へ (330.0, 88.0, 14.0, 22.0)
+KEKKA a_ue at 2 実 2.075645089149475
+KEKKA a_ue tap button 共有 (24.0, 91.0, 40.0, 36.0)
+KEKKA a_ue at 1 実 1.0993999242782593
+KEKKA a_ue at 0.5 実 0.5702610015869141
+KEKKA a_ue tap button 印刷 (66.0, 91.0, 40.0, 36.0)
+KEKKA a_ue at 1 実 1.0754129886627197
+KEKKA a_ue at 2.5 実 2.5779950618743896
+KEKKA a_ue tap button 共有 (24.0, 73.0, 42.0, 38.0)
+KEKKA a_ue at 1 実 1.0678091049194336
+KEKKA a_ue tap link ページの末尾へ (622.0, 68.0, 14.0, 22.0)
+KEKKA a_ue at 2.5 実 2.5609079599380493
+KEKKA a_ue at 2 実 2.0771939754486084
+KEKKA b_hon tap any 本 (77.0, 35.0, 46.0, 41.0)
+KEKKA b_hon at 0.6 実 0.7298399209976196
+KEKKA b_hon at 3 実 3.1540359258651733
+KEKKA b_hon at 1.8 実 1.891408920288086
+KEKKA b_hon maybe button メニュー (10.0, 530.0, 91.0, 34.0)
+KEKKA b_hon at 0.6 実 0.6592190265655518
+KEKKA b_hon tap button 共有 (162.0, 29.0, 43.0, 38.0)
+KEKKA b_hon at 1 実 1.0917240381240845
+KEKKA b_hon at 0.5 実 0.5666240453720093
+KEKKA b_hon maybe button メニュー (10.0, 530.0, 91.0, 34.0)
+KEKKA b_hon tap button 印刷 (206.0, 29.0, 43.0, 38.0)
+KEKKA b_hon at 1 実 1.0950579643249512
+KEKKA b_hon maybe button メニュー (10.0, 530.0, 91.0, 34.0)
+KEKKA b_hon tap button 目次 (12.0, 521.0, 44.0, 40.0)
+KEKKA b_hon at 1.2 実 1.315872073173523
+KEKKA b_hon tap button 目次 (12.0, 521.0, 44.0, 40.0)
+KEKKA b_hon at 2 実 2.0829319953918457
+KEKKA b_hon at 3 実 3.0641579627990723
+KEKKA b_hon at 1.8 実 1.8687820434570312
+KEKKA b_hon maybe button メニュー (10.0, 334.0, 91.0, 34.0)
+KEKKA b_hon at 0.8 実 0.8926119804382324
+KEKKA b_hon tap button 共有 (174.0, 9.0, 43.0, 38.0)
+KEKKA b_hon at 1 実 1.0839179754257202
+KEKKA b_hon at 2 実 2.070351004600525
+KEKKA b_hon at 2.5 実 2.570019006729126
+KEKKA b_hon maybe button メニュー (10.0, 530.0, 91.0, 34.0)
+KEKKA b_hon tap any オリジナル (9.0, 27.0, 46.0, 42.0)
+KEKKA b_hon at 1.5 実 1.578583002090454
+KEKKA c_ehon tap any 絵本 (127.0, 35.0, 46.0, 42.0)
+KEKKA c_ehon at 0.6 実 0.8103319406509399
+KEKKA c_ehon at 3 実 3.1428630352020264
+KEKKA c_ehon at 2 実 2.096859097480774
+KEKKA c_ehon tap button 共有 (162.0, 29.0, 43.0, 38.0)
+KEKKA c_ehon at 1 実 1.1149029731750488
+KEKKA c_ehon tap button 横にすると、大きく読めます (48.0, 449.0, 279.0, 58.0)
+KEKKA c_ehon at 2.5 実 2.6359400749206543
+KEKKA c_ehon at 2 実 2.111937999725342
+KEKKA c_ehon maybe button メニュー (7.0, 30.0, 34.0, 91.0)
+KEKKA c_ehon at 0.8 実 0.9721170663833618
+KEKKA c_ehon tap button 共有 (328.0, 182.0, 38.0, 43.0)
+KEKKA c_ehon at 1 実 1.094994068145752
+KEKKA c_ehon at 0.8 実 0.9846069812774658
+KEKKA c_ehon maybe button メニュー (7.0, 30.0, 34.0, 91.0)
+KEKKA c_ehon tap button 全画面 無い
+KEKKA c_ehon at 2 実 40.975183963775635
+KEKKA c_ehon at 3 実 3.106644034385681
+KEKKA c_ehon at 2 実 2.0810060501098633
+KEKKA c_ehon at 2 実 2.107266068458557
+KEKKA c_ehon at 2.5 実 2.6346418857574463
+KEKKA d_yoko at 2.5 実 2.629288077354431
+KEKKA d_yoko tap any 絵本 (127.0, 14.0, 46.0, 42.0)
+KEKKA d_yoko at 3.5 実 3.695773959159851
+KEKKA d_yoko at 2 実 2.0878379344940186
+KEKKA d_yoko maybe button メニュー (10.0, 334.0, 91.0, 34.0)
+KEKKA d_yoko at 0.8 実 0.932141900062561
+KEKKA d_yoko tap any 本 (65.0, 7.0, 46.0, 42.0)
+KEKKA d_yoko at 3 実 3.1286098957061768
+KEKKA d_yoko at 1.8 実 1.8802210092544556
+KEKKA d_yoko at 2.5 実 2.7148120403289795
+KEKKA d_yoko maybe button メニュー (10.0, 530.0, 91.0, 34.0)
+KEKKA d_yoko tap any Language (281.0, 28.0, 89.0, 40.0)
+KEKKA d_yoko at 1.5 実 1.6019070148468018
