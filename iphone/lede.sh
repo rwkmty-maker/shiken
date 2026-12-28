@@ -1,4 +1,5 @@
 # 調べ物（rev.340）：iPadOS 18 の Safari で、元のページの冒頭の3つの文が崩れる。字の位置を、変わるたびに書き出す。直し方の候補も並べて試す
+U0="$U"
 P=/tmp/kp/page; mkdir -p $P/lede; python3 - <<'PY'
 s=open('/tmp/kp/page/ja/index.html',encoding='utf-8',newline='').read()
 js='''<script>(function(){var V=(location.search.match(/v=(\\w)/)||[])[1]||'a',n=0,T0=Date.now(),last='';
@@ -20,3 +21,4 @@ import re,urllib.parse
 for l in open('/tmp/http.txt',encoding='utf-8',errors='replace'):
     m=re.search(r'GET /LOG\?(\S+)',l)
     if m: print(urllib.parse.unquote(m.group(1)))" > "$O/lede.txt"; wc -l "$O/lede.txt"
+U="$U0"   # 次の並びは、元のページから

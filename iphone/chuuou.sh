@@ -1,5 +1,6 @@
 # 29言語の、中央に寄せた行の全部（冒頭・題・格言・支援の枠など、折込も開いて）が、本当に真ん中にあるかを、試験機の Safari の中で測る（rev.340）。
 # 測り方はページ自身と同じ（src/script.js の INK-START〜INK-END。okuru.sh が iphone/ink.js に写す）。右から左の言語（ar）は測れない。縦と横で1回ずつ。結果は out/chuuou.txt
+U0="$U"
 P=/tmp/kp/page; mkdir -p $P/chuuou; INK=$PWD/ink.js python3 - <<'PY'
 import os
 s=open('/tmp/kp/page/ja/index.html',encoding='utf-8',newline='').read(); ink=open(os.environ['INK'],encoding='utf-8').read()
@@ -21,3 +22,4 @@ import re,urllib.parse
 for l in open('/tmp/http.txt',encoding='utf-8',errors='replace'):
     m=re.search(r'GET /CHUU\?(\S+)',l)
     if m: print(urllib.parse.unquote(m.group(1)))" | tee "$O/chuuou.txt" | cut -c1-300
+U="$U0"   # 次の並びは、元のページから
