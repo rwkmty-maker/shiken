@@ -1,0 +1,145 @@
+26.7.3
+Xcode 26.6
+iOS26.5_iPhone_17_Pro http://localhost:8000/ja/
+KEKKA os_ehon at 2 実 2.332073926925659
+KEKKA os_ehon at 1.5 実 1.743764042854309
+KEKKA os_ehon tap any 絵本 (189.0, 14.0, 46.0, 42.0)
+KEKKA os_ehon at 0.3 実 0.7504580020904541
+KEKKA os_ehon at 0.8 実 1.069814920425415
+KEKKA os_ehon at 6 実 6.936046004295349
+KEKKA os_ehon maybe button メニュー (72.0, 341.0, 91.0, 34.0)
+KEKKA os_ehon tap any オリジナル (77.0, 7.0, 46.0, 42.0)
+KEKKA os_ehon at 0.1 実 0.30257701873779297
+KEKKA os_ehon at 2 実 2.2330729961395264
+KEKKA os_hon at 2 実 2.6077680587768555
+KEKKA os_hon at 1.5 実 1.7173010110855103
+KEKKA os_hon tap any 本 (139.0, 14.0, 46.0, 43.0)
+KEKKA os_hon at 0.3 実 0.7942949533462524
+KEKKA os_hon at 0.8 実 1.3482569456100464
+KEKKA os_hon at 6 実 6.2500070333480835
+KEKKA os_hon maybe button メニュー (72.0, 341.0, 91.0, 34.0)
+KEKKA os_hon tap any オリジナル (77.0, 7.0, 46.0, 42.0)
+KEKKA os_hon at 0.1 実 0.38764309883117676
+KEKKA os_hon at 2 実 2.210873007774353
+ehon_8087_vvresize_in402x714_y-_sx0_no-_h1:20~382
+ehon_217673_resize_in750x402_y-_sx0_no-_h1:20~730
+ehon_217552_vvresize_in750x402_y-_sx0_no-_h1:20~730
+ehon_2_UP_in750x402_y-_sx0_no-_h1:20~730
+ehon_92_dom_yw_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx11_gid923
+ehon_95_f_in750x402_y-_sx0_no-_yomu_h1:20~730
+ehon_266_GAP168_in750x402_y-_sx0_no-_yomu_h1:20~730
+ehon_473_resize_in812x402_y-_sx-62_no-_yomu_h1:82~916
+ehon_475_dom_yw_in812x402_y-_sx-62_no-_yomu_h1:82~916_ctx11_gid923
+ehon_478_vvresize_in812x402_y-_sx0_no-_yomu_h1:20~854
+ehon_479_dom_yw_in812x402_y-_sx0_no-_yomu_h1:20~854_ctx11_gid923
+ehon_481_GAP217_in812x402_y-_sx0_no-_yomu_h1:20~854
+ehon_485_dom_yw_in812x402_y-_sx0_no-_yomu_h1:20~854_ctx11_gid923
+ehon_488_dom_yw_in812x402_y-_sx0_no-_yomu_h1:20~854_ctx11_gid923
+ehon_546_dom_yw_in812x402_y-_sx0_no-_yomu_h1:20~854_ctx11_gid923
+ehon_566_vvresize_in874x402_y-_sx0_no-_yomu_h1:20~854
+ehon_570_dom_yw_in874x402_y-_sx0_no-_yomu_h1:20~854_ctx11_gid923
+ehon_574_f_in874x402_y-_sx0_no-_yomu_h1:20~854
+ehon_1650_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx11_gid923_json10_focus4
+ehon_1801_GAP1202_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_4026_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl1860
+ehon_4511_GAP156_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_4697_GAP188_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_4133_GAP2330_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_4137_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl1860
+ehon_4274_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl1860_dimg2_fill1
+ehon_4343_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl1860_dimg2_fill2
+ehon_4349_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl1860_dimg2_fill2
+ehon_4352_GAP222_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_5205_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl1997_dimg2_fill3
+ehon_5208_GAP169_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_5463_GAP241_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_6109_GAP153_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_6516_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_6638_dom_y_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_9550_GAP477_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_1_UP_in874x402_y0~874_sx0_no%E2%80%93of10_yomu_h1:20~854
+ehon_12_dom_in874x402_y-_sx0_no-_yomu_h1:20~854_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_15_f_in874x402_y-_sx0_no-_yomu_h1:20~854
+ehon_239_resize_in750x402_y-_sx0_no-_yomu_h1:20~730
+ehon_242_dom_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_244_vvresize_in750x402_y-_sx0_no-_yomu_h1:20~730
+ehon_247_dom_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_251_GAP193_in750x402_y-_sx0_no-_yomu_h1:20~730
+ehon_260_dom_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_265_dom_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_294_dom_in750x402_y-_sx62_no-_yomu_h1:-42~668_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_322_dom_in750x402_y-_sx0_no-_h1:20~730_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_384_dom_in750x402_y-_sx0_no-_h1:20~730_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_386_f_in750x402_y-_sx0_no-_h1:20~730
+ehon_4801_vvresize_in402x714_y-_sx0_no-_h1:20~382
+ehon_4806_dom_in402x714_y-_sx0_no-_h1:20~382_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_4809_GAP778_in402x714_y-_sx0_no-_h1:20~382
+ehon_4839_resize_in402x714_y-_sx0_no-_h1:20~382
+ehon_4842_dom_in402x714_y-_sx0_no-_h1:20~382_ctx302_gid923_json10_focus4_gl2057_dimg2_fill3
+ehon_5892_dom_in402x714_y-_sx0_no-_h1:20~382_ctx303_gid1523_json10_focus4_gl2057_dimg2_fill3
+ehon_5895_GAP1085_in402x714_y-_sx0_no-_h1:20~382
+ehon_5901_dom_in402x714_y-_sx0_no-_h1:20~382_ctx303_gid1523_json10_focus4_gl2057_dimg2_fill3
+ehon_5907_dom_in402x714_y-_sx0_no-_h1:20~382_ctx303_gid1523_json10_focus4_gl2057_dimg2_fill3
+ehon_5921_dom_in402x714_y-_sx0_no-_h1:20~382_ctx303_gid1523_json10_focus4_gl2057_dimg2_fill3
+ehon_6046_dom_in402x714_y-_sx0_no-_h1:20~382_ctx303_gid1523_json10_focus4_gl2057_dimg2_fill3
+ehon_6053_GAP155_in402x714_y-_sx0_no-_h1:20~382
+ehon_23371_GAP223_in402x714_y-_sx0_no-_h1:20~382
+ehon_23581_GAP212_in402x714_y-_sx0_no-_h1:20~382
+ehon_26304_GAP239_in402x714_y-_sx0_no-_h1:20~382
+ehon_41521_GAP584_in402x714_y-_sx0_no-_h1:20~382
+hon_1913_vvresize_in402x714_y-_sx0_no-_h1:20~382
+hon_98167_vvresize_in750x307_y-_sx0_no-_h1:20~730
+hon_85107_vvresize_in750x292_y-_sx0_no-_h1:20~730
+hon_86114_resize_in750x292_y-_sx0_no-_h1:20~730
+hon_98336_vvresize_in750x386_y-_sx0_no-_h1:20~730
+hon_98407_vvresize_in750x402_y-_sx0_no-_h1:20~730
+hon_98445_resize_in750x402_y-_sx0_no-_h1:20~730
+hon_2_UP_in750x402_y-_sx0_no-_h1:20~730
+hon_68_dom_yw_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx5_gid431
+hon_70_f_in750x402_y-_sx0_no-_yomu_h1:20~730
+hon_281_resize_in812x402_y-_sx-62_no-_yomu_h1:82~916
+hon_283_dom_yw_in812x402_y-_sx-62_no-_yomu_h1:82~916_ctx5_gid431
+hon_286_vvresize_in812x402_y-_sx0_no-_yomu_h1:20~854
+hon_288_GAP171_in812x402_y-_sx0_no-_yomu_h1:20~854
+hon_293_dom_yw_in812x402_y-_sx0_no-_yomu_h1:20~854_ctx5_gid431
+hon_296_dom_yw_in812x402_y-_sx0_no-_yomu_h1:20~854_ctx5_gid431
+hon_334_dom_yw_in812x402_y-_sx0_no-_yomu_h1:20~854_ctx5_gid431
+hon_340_dom_yw_in812x402_y-_sx0_no-_yomu_h1:20~854_ctx5_gid431
+hon_346_vvresize_in874x402_y-_sx0_no-_yomu_h1:20~854
+hon_347_f_in874x402_y-_sx0_no-_yomu_h1:20~854
+hon_1352_dom_y_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854_ctx5_gid431_json33_fill1_focus6
+hon_1360_dom_y_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854_ctx5_gid431_json33_fill1_focus6
+hon_1492_GAP1122_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854
+hon_2006_GAP512_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854
+hon_2010_dom_y_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854_ctx258_gid431_json33_fill6_focus6_gl79
+hon_2176_GAP170_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854
+hon_2314_dom_y_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854_ctx258_gid431_json33_fill6_focus6_gl136
+hon_3645_dom_y_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854_ctx259_gid442_json33_fill6_focus6_gl174
+hon_7313_GAP339_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854
+hon_1_UP_in874x402_y0~874_sx0_no1of40_yomu_h1:20~854
+hon_29_dom_in874x402_y-_sx0_no-_yomu_h1:20~854_ctx259_gid442_json33_fill6_focus6_gl174
+hon_38_f_in874x402_y-_sx0_no-_yomu_h1:20~854
+hon_355_resize_in750x402_y-_sx0_no-_yomu_h1:20~730
+hon_356_dom_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx259_gid442_json33_fill6_focus6_gl174
+hon_358_vvresize_in750x402_y-_sx0_no-_yomu_h1:20~730
+hon_360_dom_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx259_gid442_json33_fill6_focus6_gl174
+hon_362_GAP245_in750x402_y-_sx0_no-_yomu_h1:20~730
+hon_371_dom_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx259_gid442_json33_fill6_focus6_gl174
+hon_374_dom_in750x402_y-_sx0_no-_yomu_h1:20~730_ctx259_gid442_json33_fill6_focus6_gl174
+hon_1362_dom_in750x402_y-_sx62_no-_yomu_h1:-42~668_ctx259_gid442_json33_fill6_focus6_gl174
+hon_1365_GAP1002_in750x402_y-_sx0_no-_yomu_h1:20~730
+hon_1403_dom_in750x402_y-_sx0_no-_h1:20~730_ctx259_gid442_json33_fill6_focus6_gl174
+hon_1491_dom_in750x402_y-_sx0_no-_h1:20~730_ctx259_gid442_json33_fill6_focus6_gl174
+hon_1495_f_in750x402_y-_sx0_no-_h1:20~730
+hon_8414_resize_in402x714_y-_sx0_no-_h1:20~382
+hon_8418_dom_in402x714_y-_sx0_no-_h1:20~382_ctx259_gid442_json33_fill6_focus6_gl174
+hon_9191_dom_in402x714_y-_sx0_no-_h1:20~382_ctx259_gid827_json33_fill6_focus6_gl174
+hon_9193_GAP794_in402x714_y-_sx0_no-_h1:20~382
+hon_9201_dom_in402x714_y-_sx0_no-_h1:20~382_ctx259_gid827_json33_fill6_focus6_gl174
+hon_9207_dom_in402x714_y-_sx0_no-_h1:20~382_ctx259_gid827_json33_fill6_focus6_gl174
+hon_9216_dom_in402x714_y-_sx0_no-_h1:20~382_ctx259_gid827_json33_fill6_focus6_gl174
+hon_9288_dom_in402x714_y-_sx0_no-_h1:20~382_ctx259_gid827_json33_fill6_focus6_gl174
+hon_8395_vvresize_in402x714_y-_sx0_no-_h1:20~382
+hon_8398_dom_in402x714_y-_sx0_no-_h1:20~382_ctx259_gid442_json33_fill6_focus6_gl174
+hon_8402_GAP475_in402x714_y-_sx0_no-_h1:20~382
+hon_11400_GAP251_in402x714_y-_sx0_no-_h1:20~382
