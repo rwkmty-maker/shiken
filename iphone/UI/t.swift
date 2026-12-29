@@ -21,7 +21,10 @@ final class T: XCTestCase {
         if el.isHittable || !s.frame.contains(el.frame) { el.tap() } else { let f = el.frame; s.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: f.midX - s.frame.minX, dy: f.midY - s.frame.minY)).tap() }
         t = Date()
       case "sheet":   // 共有の窓の中の、この字を含む物を押す（「|」でどれか）
-        var hit = false; for l in step.dropFirst(6).split(separator: "|") { for q in [s.cells, s.buttons] { let e = q.matching(NSPredicate(format: "label CONTAINS[c] %@", String(l))).firstMatch; if !hit && e.exists { e.tap(); hit = true; print("KEKKA", tag, "sheet", e.label) } } }; if !hit { print("KEKKA", tag, step, "無い"); shot("nai") }; t = Date()
+        // iOS 26 の共有の窓は、別の仕組みで出ていて、セルやボタンとして見つからない事がある。12秒待って無ければ、「@横,縦」（0〜1）の場所を押す
+        let ks = step.dropFirst(6).split(separator: "|").map(String.init); var hit = false; let end = Date().addingTimeInterval(12)
+        while !hit && Date() < end { for l in ks where !hit && !l.hasPrefix("@") { for q in [s.cells, s.buttons, s.staticTexts, s.otherElements] where !hit { let e = q.matching(NSPredicate(format: "label CONTAINS[c] %@", l)).firstMatch; if e.exists && s.webViews.staticTexts[e.label].exists == false { print("KEKKA", tag, "sheet", e.label, "\(e.frame)"); e.tap(); hit = true } } }; if !hit { sleep(1) } }
+        if !hit { print("KEKKA", tag, step, "無い"); shot("nai"); if let p = ks.first(where: { $0.hasPrefix("@") }) { let v = p.dropFirst().split(separator: ",").map { Double($0)! }; at(v[0], v[1]).tap() } }; t = Date()
       case "allow":   // 機械が出す許可の窓
         let b = XCUIApplication(bundleIdentifier: "com.apple.springboard"); for a in [b, s] { let al = a.alerts.firstMatch; if al.waitForExistence(timeout: 3) { print("KEKKA", tag, "alert", al.label, al.buttons.allElementsBoundByIndex.map { $0.label }); al.buttons.element(boundBy: al.buttons.count - 1).tap() } }; t = Date()
       case "app": XCUIApplication(bundleIdentifier: w[1]).activate(); t = Date()
