@@ -6,7 +6,7 @@ go shashin "tap button 共有;at 1;tap any 全部入りhtml;tap any 心の正体
 python3 - "$HOME/Library/Developer/CoreSimulator/Devices/$ID/data/Media/PhotoData/Photos.sqlite" <<'P' | tee -a "$O/log.txt"   # 「写真」の中の並び：撮った日時の順と、足した順
 import sqlite3,sys
 c=sqlite3.connect(f'file:{sys.argv[1]}?mode=ro',uri=True)
-r=c.execute("select b.ZORIGINALFILENAME,datetime(a.ZDATECREATED+978307200,'unixepoch','localtime'),a.ZADDEDDATE,a.Z_PK from ZASSET a join ZADDITIONALASSETATTRIBUTES b on b.ZASSET=a.Z_PK where b.ZORIGINALFILENAME like '%心の正体%' or b.ZORIGINALFILENAME like '%-__.jpg' order by a.ZDATECREATED").fetchall()
+r=c.execute("select b.ZORIGINALFILENAME,datetime(a.ZDATECREATED+978307200,'unixepoch','localtime'),a.ZADDEDDATE,a.Z_PK from ZASSET a join ZADDITIONALASSETATTRIBUTES b on b.ZASSET=a.Z_PK order by a.ZADDEDDATE desc,a.Z_PK desc limit 52").fetchall()[::-1]; r.sort(key=lambda x:x[1])   # 名前は iOS が付け直すので、新しく足した52枚を見る
 print('写真',len(r),'枚'); print('撮った日時の順',[(x[0],x[1]) for x in r]); print('足した順',[x[0] for x in sorted(r,key=lambda x:(x[2],x[3]))])
 P
 go insatsu "tap button 印刷;at 1;tap any 絵本;at 0.5;tap button 印刷;at 6;at 25;tree;esc;at 2"

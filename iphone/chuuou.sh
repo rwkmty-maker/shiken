@@ -16,7 +16,7 @@ async function all(){await Z(9000);var ls=[].map.call(d.querySelectorAll('input[
 all();var W=innerWidth;addEventListener('resize',function(){if(innerWidth!==W){W=innerWidth;all()}})})</script>'''
 i=s.rindex('</body>'); open('/tmp/kp/page/chuuou/index.html','w',encoding='utf-8',newline='').write(s[:i]+js+s[i:])
 PY
-U="http://localhost:8000/chuuou/"; go chuuou "at 100;turn landscape;at 100;turn portrait;at 1"
+U="http://localhost:8000/chuuou/"; go chuuou "at 130;turn landscape;at 130;turn portrait;at 1"   # 29言語で約90秒。機械が遅い時の余裕を足した（足りないと、最後の言語を測っている途中で向きが変わり、外れに見える）
 python3 -c "
 import re,urllib.parse
 for l in open('/tmp/http.txt',encoding='utf-8',errors='replace'):
