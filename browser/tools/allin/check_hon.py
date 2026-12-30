@@ -11,7 +11,7 @@ PROB = []
 MEAN, PEAK = (1.6, 40)
 KOMA = 4
 sys.path.insert(0, f'{H}/tools/epub')
-from honbun import URLS
+URLS = ['https://jpnyui.pages.dev/', 'https://jpnyui.github.io/', 'https://jpnyui.netlify.app/', 'https://jpnyui.vercel.app/', 'https://doi.org/10.5281/zenodo.25315467']
 UN7 = open(f'{H}/tools/allin/node_page.cjs', encoding='utf-8').read()
 UN7 = UN7[UN7.index('function un7'):UN7.index('module.exports')]
 PHONE = {'webkit': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1', 'chromium': 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36', 'firefox': 'Mozilla/5.0 (Android 14; Mobile; rv:133.0) Gecko/133.0 Firefox/133.0'}

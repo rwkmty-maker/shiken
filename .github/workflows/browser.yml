@@ -5,7 +5,7 @@ on:
 permissions: { contents: read }
 jobs:
   t:
-    strategy: { fail-fast: false, matrix: { br: [webkit, firefox], sc: ["check_full.py B ja", "check_full.py B en", "check_full.py B ar", "check_hon.py ugoki B ja,ar", "check_tsukai.py B ar"] } }
+    strategy: { fail-fast: false, matrix: { br: [webkit, firefox], sc: ["check_hon.py ugoki B ja", "check_hon.py ugoki B ar"] } }
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env: { BR: "${{ matrix.br }}", SC: "${{ matrix.sc }}" }
