@@ -1,0 +1,67 @@
+15.8.3
+Xcode 16.4
+iOS18.5_iPhone_SE_(3rd_generation) http://localhost:8000/ja/
+KEKKA a_ue at 1 実 14.074851036071777
+KEKKA a_ue tap link ページの末尾へ (330.0, 88.0, 14.0, 22.0)
+KEKKA a_ue at 2.5 実 2.5426520109176636
+KEKKA a_ue tap link ページの先頭へ (329.0, 9770.0, 13.0, 18.0)
+KEKKA a_ue at 2 実 2.0608550310134888
+KEKKA a_ue tap any 共有 (24.0, 91.0, 40.0, 36.0)
+KEKKA a_ue at 1 実 1.0598160028457642
+KEKKA a_ue at 0.5 実 0.5488420724868774
+KEKKA a_ue tap any 印刷 (66.0, 91.0, 40.0, 36.0)
+KEKKA a_ue at 1 実 1.0627150535583496
+KEKKA a_ue at 2.5 実 2.598502993583679
+KEKKA a_ue tap any 共有 (24.0, 73.0, 42.0, 38.0)
+KEKKA a_ue at 1 実 1.0813510417938232
+KEKKA a_ue tap link ページの末尾へ (622.0, 68.0, 14.0, 22.0)
+KEKKA a_ue at 2.5 実 2.5929239988327026
+KEKKA a_ue at 2 実 2.0739740133285522
+KEKKA b_hon tap any 本 (77.0, 35.0, 46.0, 42.0)
+KEKKA b_hon at 0.6 実 0.7780210971832275
+KEKKA b_hon at 3 実 3.1198270320892334
+KEKKA b_hon at 1.8 実 1.89895498752594
+KEKKA b_hon maybe button メニュー (10.0, 530.0, 91.0, 34.0)
+KEKKA b_hon at 0.6 実 0.6559430360794067
+KEKKA b_hon tap any 共有 (162.0, 29.0, 43.0, 38.0)
+KEKKA b_hon at 1 実 1.077309012413025
+KEKKA b_hon at 0.5 実 0.6028029918670654
+KEKKA b_hon maybe button メニュー 無い
+KEKKA b_hon tap any 印刷 (206.0, -27.0, 43.0, 38.0)
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:21: error: -[UI.T testSteps] : Failed to not hittable: Other, {{206.0, -27.0}, {43.0, 38.0}}, label: '印刷'
+KEKKA c_ehon tap any 絵本 (127.0, 35.0, 46.0, 42.0)
+KEKKA c_ehon at 0.6 実 0.7235900163650513
+KEKKA c_ehon at 3 実 3.1163580417633057
+KEKKA c_ehon at 2 実 2.112426996231079
+KEKKA c_ehon tap any 共有 (162.0, 29.0, 43.0, 38.0)
+KEKKA c_ehon at 1 実 1.0923939943313599
+KEKKA c_ehon tap button 横にすると、大きく読めます (48.0, 449.0, 279.0, 58.0)
+KEKKA c_ehon at 2.5 実 2.5826340913772583
+KEKKA c_ehon at 2 実 2.1124730110168457
+KEKKA c_ehon naka maybe メニュー (7.0, 30.0, 34.0, 91.0)
+KEKKA c_ehon at 0.8 実 0.8880449533462524
+KEKKA c_ehon naka any 共有 (328.0, 182.0, 38.0, 43.0)
+KEKKA c_ehon at 1 実 1.1069960594177246
+KEKKA c_ehon at 0.8 実 0.8785920143127441
+KEKKA c_ehon naka maybe メニュー 無い
+KEKKA c_ehon at 0.8 実 3.835018038749695
+KEKKA c_ehon naka any 全画面 (7.0, 613.0, 38.0, 42.0)
+KEKKA c_ehon at 2 実 2.1151139736175537
+KEKKA c_ehon at 3 実 3.082648992538452
+KEKKA c_ehon at 2 実 2.258020043373108
+KEKKA c_ehon at 2 実 2.09860897064209
+KEKKA c_ehon at 2.5 実 2.6278319358825684
+KEKKA d_yoko at 2.5 実 2.6521120071411133
+KEKKA d_yoko tap any 絵本 (127.0, 14.0, 46.0, 42.0)
+KEKKA d_yoko at 3.5 実 3.633144974708557
+KEKKA d_yoko at 2 実 2.1126919984817505
+KEKKA d_yoko maybe button メニュー (10.0, 334.0, 91.0, 34.0)
+KEKKA d_yoko at 0.8 実 0.8747769594192505
+KEKKA d_yoko tap any 本 (65.0, 7.0, 46.0, 42.0)
+KEKKA d_yoko at 3 実 3.055293083190918
+KEKKA d_yoko at 1.8 実 1.857712984085083
+KEKKA d_yoko at 2.5 実 2.5847089290618896
+KEKKA d_yoko maybe button メニュー (10.0, 530.0, 91.0, 34.0)
+KEKKA d_yoko tap any Language (296.0, 28.0, 73.0, 40.0)
+KEKKA d_yoko at 1.5 実 1.573580026626587
+だめだった組：��上の「無い」か error の行。写真は撮れた所まで在る）
