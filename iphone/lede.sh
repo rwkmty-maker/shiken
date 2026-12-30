@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded',function(){look('dcl');new Mutation
 setInterval(function(){look('int')},250);document.fonts.addEventListener('loadingdone',function(){look('font')});document.fonts.ready.then(function(){look('ready')})})()</script>'''
 i=s.index('</head>'); open('/tmp/kp/page/lede/index.html','w',encoding='utf-8',newline='').write(s[:i]+js+s[i:])
 PY
-for v in a b c d e f; do U="http://localhost:8000/lede/?v=$v"; go lede_$v "at 6;tap button 共有;at 1;point 0.5 0.76;at 1.5"; done
+for v in a b c d e f; do U="http://localhost:8000/lede/?v=$v"; go lede_$v "at 6;tap any 共有;at 1;point 0.5 0.76;at 1.5"; done
 U="http://localhost:8000/ja/"; go moto "at 1;at 7"
 python3 -c "
 import re,urllib.parse
