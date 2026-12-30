@@ -23,7 +23,8 @@ which xcodegen >/dev/null || brew install xcodegen >/dev/null 2>&1
 xcodegen generate -q; xcodebuild build-for-testing -project Tap.xcodeproj -scheme UI -destination "id=$ID" -derivedDataPath dd -quiet 2>&1 | tail -20
 go() { # 印 動きの並び（UI/t.swift の STEPS）
   xcrun simctl openurl $ID "$U"; sleep ${WAIT:-15}
-  TEST_RUNNER_TAG=$1 TEST_RUNNER_STEPS="$2" TEST_RUNNER_OUT=$O xcodebuild test-without-building -project Tap.xcodeproj -scheme UI -destination "id=$ID" -derivedDataPath dd 2>&1 | grep -E "KEKKA|error: -" | cut -c1-900 | tee -a "$O/log.txt"; [ ${PIPESTATUS[0]} = 0 ] || DAME="$DAME $1"; }   # DAME：だめだった組（押す物が無い・Safari が起動しない など）
+  TEST_RUNNER_TAG=$1 TEST_RUNNER_STEPS="$2" TEST_RUNNER_OUT=$O xcodebuild test-without-building -project Tap.xcodeproj -scheme UI -destination "id=$ID" -derivedDataPath dd 2>&1 | tee /tmp/xt.txt | grep -E "KEKKA|error: -" | cut -c1-900 | tee -a "$O/log.txt"; [ ${PIPESTATUS[0]} = 0 ] && return; DAME="$DAME $1"
+  grep -q KEKKA /tmp/xt.txt || { echo "台本が1行も動かずに終わった（$1）。xcodebuild の終わりの所："; grep -vE "^ *$|^    (export|cd) " /tmp/xt.txt | tail -12 | cut -c1-400; } | tee -a "$O/log.txt"; }   # DAME：だめだった組（押す物が無い・Safari が起動しない など）
 for K in ${KIND:-hyouji r339}; do . ./$K.sh; done   # 動きの並び（iphone/<名前>.sh。空白で区切って、いくつでも）
 for f in "$O"/*.png; do sips -Z ${PX:-1100} "$f" >/dev/null; done
 [ -z "$DAME" ] || { echo "だめだった組：$DAME（上の「無い」か error の行。写真は撮れた所まで在る）" | tee -a "$O/log.txt"; exit 1; }
