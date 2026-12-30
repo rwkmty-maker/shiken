@@ -1,4 +1,4 @@
-import os, sys
+import os, sys, urllib.parse
 from playwright.sync_api import sync_playwright
 F = os.environ.get('FULL') or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), '.build/full')
 U = f'file://{F}/ja/index.html'
@@ -45,14 +45,52 @@ with sync_playwright() as p:
                 onaji(f'{t} {k} 閉じた後', mae, g.evaluate(ST))
                 if g.evaluate(ACT) != k:
                     bad(t, k, '閉じた後、選んでいる所が押したボタンでない', g.evaluate(ACT))
-            g.evaluate("(b => { b.focus({ preventScroll: true }); b.click(); document.querySelector('.yw').click(); })(document.querySelector('.tools [data-k=pdf]'))")
+            g.evaluate("(b => { b.focus({ preventScroll: true }); b.click(); document.querySelector('.yw').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true })); })(document.querySelector('.tools [data-k=pdf]'))")
             g.wait_for_timeout(1200)
             onaji(f'{t} 待ちをやめた後', mae, g.evaluate(ST))
             if g.evaluate("!!document.querySelector('.y,.yw')"):
                 bad(t, '待ちをやめたのに、読む画面が出た')
+            g.evaluate("(b => { b.click(); document.querySelector('.yw').click(); })(document.querySelector('.tools [data-k=pdf]'))")
+            g.wait_for_timeout(2500)
+            if not g.evaluate("!!document.querySelector('.y .on canvas')"):
+                bad(t, '「本」を2度続けて押すと、開かない')
+            g.keyboard.press('Escape')
+            g.wait_for_timeout(700)
+            onaji(f'{t} 2度押しで開いて閉じた後', mae, g.evaluate(ST))
             if er:
                 bad(t, 'エラー', er[:3])
             c.close()
+
+        def dasu(r):
+            q = urllib.parse.urlparse(r.request.url).path
+            f = F + q + ('index.html' if q.endswith('/') else '')
+            r.fulfill(path=f, content_type='text/html; charset=utf-8') if os.path.isfile(f) and f.endswith('.html') else r.abort()
+        c = b.new_context(viewport=dict(width=1280, height=800), locale='ja-JP')
+        c.route('**/*', dasu)
+        g = c.new_page()
+        O = 'https://jpnyui.pages.dev'
+        g.goto(O + '/ja/')
+        g.wait_for_timeout(1500)
+        g.click('.tools [data-k=pdf]')
+        g.wait_for_selector('.y .on canvas', timeout=30000)
+        g.select_option('.y-lang', 'en')
+        g.wait_for_timeout(1500)
+        a1 = g.evaluate('location.pathname+location.hash')
+        g.click('.y .vs button')
+        g.wait_for_timeout(1200)
+        a2 = [g.evaluate('location.pathname+location.hash'), g.evaluate("document.querySelector('input[name=lang]:checked').id"), g.evaluate("!!document.querySelector('.y')")]
+        print(f'{br} サイト：開いている間 {a1} → 閉じた後 {a2}')
+        if a1 != '/en/#book' or a2 != ['/en/', 'L-en', False]:
+            bad(br, '言語を変えて閉じた後のアドレスが、中身の言語と違う', a1, a2)
+        g.goto('about:blank')
+        g.goto(O + '/ja/#book')
+        g.wait_for_selector('.y .on canvas', timeout=30000)
+        g.wait_for_timeout(500)
+        g.click('.y .vs button')
+        g.wait_for_timeout(1200)
+        if g.evaluate("!!document.querySelector('.y,.yw')") or g.evaluate('location.hash'):
+            bad(br, '/ja/#book で来て閉じたのに、また開く', g.evaluate('location.href'))
+        c.close()
         if br == 'chromium':
             c = b.new_context(viewport=dict(width=734, height=393), screen=dict(width=852, height=393), has_touch=True, is_mobile=True, user_agent=UA)
             c.add_init_script(NOFS + ';for(const [k,v] of [["width",852],["height",393]])Object.defineProperty(Screen.prototype,k,{get:()=>v})')

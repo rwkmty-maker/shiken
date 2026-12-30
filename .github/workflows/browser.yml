@@ -5,7 +5,7 @@ on:
 permissions: { contents: read }
 jobs:
   t:
-    strategy: { fail-fast: false, matrix: { br: [webkit, firefox], sc: ["check_tsukai.py B ja", "check_tojiru.py B"] } }
+    strategy: { fail-fast: false, matrix: { br: [webkit, firefox], sc: ["check_tsukai.py B ja", "check_tojiru.py B", "check_yubi.py B ja", "check_yubi.py B ar"] } }
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env: { BR: "${{ matrix.br }}", SC: "${{ matrix.sc }}" }
@@ -15,6 +15,6 @@ jobs:
         with: { python-version: "3.13" }
       - run: |
           E=${GITHUB_REF_NAME#browser-}; P=page; [ "$E" = main ] || P=page-$E; git clone -q --depth 1 -b $P "https://github.com/${{ github.repository }}" /tmp/kp; mkdir -p browser/.build; ln -s /tmp/kp/page browser/.build/full
-          pip install -q playwright; python -m playwright install --with-deps $BR
+          pip install -q playwright; (cd browser && npm i --silent --no-save fflate@0.8.4); python -m playwright install --with-deps $BR
       - run: cd browser && python tools/allin/${SC/ B/ $BR}
         env: { JOBS: "3" }

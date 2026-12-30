@@ -6,7 +6,7 @@ F = os.environ.get('KANZEN') or f'{H}/.build/full'
 BR = sys.argv[1] if len(sys.argv) > 1 else 'chromium'
 LANGS = sys.argv[2].split(',') if len(sys.argv) > 2 else ['ja', 'ar']
 UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1'
-MADO = {'縦': (390, 844, True), '横': (844, 390, True), '板': (820, 1180, True), 'PC': (1440, 900, False)}
+MADO = {'縦': (390, 844, True), '小': (375, 667, True), '極小': (320, 568, True), '横': (844, 390, True), '板': (820, 1180, True), 'PC': (1440, 900, False)}
 JS = "window.K={W:t=>new Promise(r=>setTimeout(r,t)),q:s=>document.querySelector(s),no:()=>K.q('.y-no').textContent.replace(/[–—]/g,'-').trim(),\nidle:async()=>{let n=0;for(let i=0;i<400&&n<4;i++){await K.W(30);n=K.q('.y-gl').hidden&&!K.q('.y-wait').classList.contains('on')&&!K.q('.y').classList.contains('mada')?n+1:0}return K.no()},\nev:(t,id,x,y)=>K.q('.y-stage').dispatchEvent(new PointerEvent(t,{bubbles:true,cancelable:true,pointerId:id,pointerType:'touch',isPrimary:id===1,clientX:x,clientY:y,button:0,buttons:1})),\nbk:()=>{const r=K.q('.y-book').getBoundingClientRect();return [r.left,r.top,r.width,r.height]},z:()=>K.bk()[3]/K.q('.y-book').offsetHeight,\ndrag:async(x0,y0,x1,y1,n,hold)=>{K.ev('pointerdown',1,x0,y0);for(let i=1;i<=n;i++){await K.W(16);K.ev('pointermove',1,x0+(x1-x0)*i/n,y0+(y1-y0)*i/n)}if(hold)await K.W(hold);K.ev('pointerup',1,x1,y1)},\npinch:async(cx,cy,a,b,mx,my)=>{K.ev('pointerdown',1,cx-a,cy);K.ev('pointerdown',2,cx+a,cy);for(let i=1;i<=8;i++){await K.W(16);const r=a+(b-a)*i/8,x=cx+mx*i/8,y=cy+my*i/8;K.ev('pointermove',1,x-r,y);K.ev('pointermove',2,x+r,y)}const p=K.bk();K.ev('pointerup',1,cx+mx-b,cy+my);K.ev('pointerup',2,cx+mx+b,cy+my);return p},\nrg:(v,t)=>{const r=K.q('.y-rg');if(v!==null)r.value=v;r.dispatchEvent(new Event(t,{bubbles:true}))},key:k=>K.q('.y').dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}))};"
 
 def one(a):
@@ -99,7 +99,7 @@ def one(a):
                 want(at('つまんだ所の下の点が、指に付いてくる（1px まで）'), [abs(x) <= 1.5 for x in d], [True, True])
             g.wait_for_timeout(900)
             want(at('3倍に広げた'), abs(J('K.z()') - 3) < 0.12, True)
-            komaka = J("(async()=>{for(let i=0;i<200;i++){const v=[...document.querySelectorAll('.y-hs canvas')];if(v.length&&v.every(c=>c.width>=c.offsetWidth*devicePixelRatio*K.z()*.97))return true;await K.W(40)}return false})()")
+            komaka = J("(async()=>{for(let i=0;i<200;i++){const v=[...document.querySelectorAll('.y-k canvas')];if(v.length&&v.every(c=>c.width>=c.offsetWidth*devicePixelRatio*K.z()*.97))return true;await K.W(40)}return false})()")
             want(at('細かく描き直す'), komaka, True)
             J(f'K.pinch({cx},{cy},30,150,0,0)')
             g.wait_for_timeout(500)
@@ -150,8 +150,12 @@ def one(a):
             idle()
             J("K.q('.y-mn').click()")
             g.wait_for_timeout(500)
-            q = J("()=>{const V=[...document.querySelectorAll('.y-bar button,.y-bar select,.y-bar input,.y-back')].filter(e=>e.offsetWidth&&getComputedStyle(e).visibility!=='hidden'),o=[];const R=V.map(e=>e.getBoundingClientRect()),n=e=>e.className+(e.getAttribute('aria-label')||e.textContent);\n              V.forEach((e,i)=>{const r=R[i];if(r.width<24||r.height<24)o.push('小さい '+n(e));if(!(e.getAttribute('aria-label')||e.textContent).trim()||/undefined/.test(n(e)+(e.dataset.tip||'')))o.push('名前が無い '+e.outerHTML.slice(0,80));if(r.left<-.5||r.right>innerWidth+.5||r.top<-.5||r.bottom>innerHeight+.5)o.push('はみ出す '+n(e));for(let j=0;j<i;j++){const a=R[j];if(a.left<r.right-1&&r.left<a.right-1&&a.top<r.bottom-1&&r.top<a.bottom-1)o.push('重なる '+n(e)+'×'+n(V[j]))}});if(K.q('.y-rg').offsetWidth<70)o.push('つまみが短い '+K.q('.y-rg').offsetWidth);return o}")
+            q = J("()=>{const V=[...document.querySelectorAll('.y-bar button,.y-bar select,.y-bar input,.y-back,.y-turn')].filter(e=>e.offsetWidth&&getComputedStyle(e).visibility!=='hidden'),o=[];const R=V.map(e=>e.getBoundingClientRect()),n=e=>e.className+(e.getAttribute('aria-label')||e.textContent);\n              V.forEach((e,i)=>{const r=R[i];if(r.width<24||r.height<24)o.push('小さい '+n(e));if(!(e.getAttribute('aria-label')||e.textContent).trim()||/undefined/.test(n(e)+(e.dataset.tip||'')))o.push('名前が無い '+e.outerHTML.slice(0,80));if(r.left<-.5||r.right>innerWidth+.5||r.top<-.5||r.bottom>innerHeight+.5)o.push('はみ出す '+n(e));for(let j=0;j<i;j++){const a=R[j];if(a.left<r.right-1&&r.left<a.right-1&&a.top<r.bottom-1&&r.top<a.bottom-1)o.push('重なる '+n(e)+'×'+n(V[j]))}});if(K.q('.y-rg').offsetWidth<70)o.push('つまみが短い '+K.q('.y-rg').offsetWidth);return o}")
             want(at('ボタンの大きさ・名前・はみ出し・重なり'), q, [])
+            want(at('戻る印が出ている'), J("K.q('.y-back').offsetWidth>0&&getComputedStyle(K.q('.y-back')).visibility"), 'visible')
+            J(f'K.pinch({cx},{cy},40,140,0,0)')
+            g.wait_for_timeout(300)
+            want(at('拡大中は、戻る印が字に乗らない'), J("getComputedStyle(K.q('.y-back')).visibility"), 'hidden')
         if er:
             P.append(f'{BR} {L} {tag}：誤り {er[:3]}')
         b.close()
@@ -289,7 +293,7 @@ def two(a):
         J('K.idle()')
         want('寄ったまま、先の側を押すと、次の文へ', [J(V) - v, abs(J('K.z()') - z) < 0.01], [1, True])
         g.wait_for_timeout(500)
-        ok = J("(async()=>{for(let i=0;i<100;i++){const v=[...document.querySelectorAll('.y-hs canvas')];if(v.length&&v.every(c=>c.width>=c.offsetWidth*devicePixelRatio*K.z()*.97))return true;await K.W(40)}return false})()")
+        ok = J("(async()=>{for(let i=0;i<100;i++){const v=[...document.querySelectorAll('.y-k canvas')];if(v.length&&v.every(c=>c.width>=c.offsetWidth*devicePixelRatio*K.z()*.97))return true;await K.W(40)}return false})()")
         want('寄った所は、画面の細かさで描く', ok, True)
         J(f"(async()=>{{K.ev('pointerdown',1,{cx},{cy});await K.W(560);K.ev('pointerup',1,{cx},{cy})}})()")
         g.wait_for_timeout(500)
@@ -350,7 +354,7 @@ def yaru(q):
 if __name__ == '__main__':
     N = []
     with ProcessPoolExecutor(int(os.environ.get('JOBS', 4))) as ex:
-        for a, p in ex.map(yaru, [(n, (L, t)) for L in LANGS for n in (1, 2) for t in MADO]):
+        for a, p in ex.map(yaru, [(n, (L, t)) for L in LANGS for n in (1, 2) for t in MADO if n == 1 or '小' not in t]):
             print(*a, len(p), flush=True)
             N += p
     print('PROBLEMS', len(N))

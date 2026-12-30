@@ -9,6 +9,6 @@ function rep(w){var s=getComputedStyle(p),b=document.querySelector('.y-book'),r=
 setInterval(function(){rep('t')},700);addEventListener('pointerdown',function(e){var q=e.target.closest('button,.y-stage');rep('DOWN'+Math.round(e.clientX)+','+Math.round(e.clientY)+'='+(q?q.className||q.dataset.k:'-').replace(/ /g,'.'))},true)})</script>'''
 i=s.index('</head>'); open('/tmp/kp/page/yoko/index.html','w',encoding='utf-8',newline='').write(s[:i]+js+s[i:])
 PY
-U="http://localhost:8000/yoko/?t=yoko"; go yk_yoko "turn landscape;at 2;swipe up;at 1.5;tap any 絵本;at 4;maybe button メニュー;at 0.7;tap button 共有;at 1.2;point 0.5 0.75;at 0.6;swipe left;at 2;maybe button メニュー;tap any オリジナル;at 2.5;turn portrait;at 2"
-U="http://localhost:8000/yoko/?t=tate"; go yk_tate "swipe up;at 1.5;tap any 本;at 4;turn landscape;at 3;maybe button メニュー;at 0.7;tap button 共有;at 1.2;point 0.5 0.75;at 0.6;swipe left;at 2;maybe button メニュー;tap any オリジナル;at 2.5;turn portrait;at 2"
+U="http://localhost:8000/yoko/?t=yoko"; go yk_yoko "turn landscape;at 2;swipe up;at 1.5;tap any 絵本;at 4;maybe button メニュー;at 0.7;tap any 共有;at 1.2;point 0.5 0.75;at 0.6;swipe left;at 2;maybe button メニュー;tap any オリジナル;at 2.5;turn portrait;at 2"
+U="http://localhost:8000/yoko/?t=tate"; go yk_tate "swipe up;at 1.5;tap any 本;at 4;turn landscape;at 3;maybe button メニュー;at 0.7;tap any 共有;at 1.2;point 0.5 0.75;at 0.6;swipe left;at 2;maybe button メニュー;tap any オリジナル;at 2.5;turn portrait;at 2"
 grep -o '/k?[^ ]*' /tmp/http.txt >> "$O/log.txt"; U="$U0"
