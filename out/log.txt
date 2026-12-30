@@ -1,0 +1,197 @@
+15.8.3
+Xcode 26.3
+iOS26.2_iPhone_17 http://localhost:8000/ja/
+混み具合 27、待った秒 350
+KEKKA y yomikomi 本 出た
+KEKKA y at 2 実 2.2518370151519775
+KEKKA y tap any 本 (77.0, 76.0, 46.0, 42.0)
+KEKKA y at 3 実 3.3741419315338135
+KEKKA y at 1.6 実 1.773576021194458
+KEKKA y at 3 実 3.1323020458221436
+KEKKA y at 0.5 実 0.6910439729690552
+KEKKA y at 1 実 1.1621469259262085
+KEKKA y at 5.6 実 5.853805065155029
+KEKKA y at 0.5 実 0.8682219982147217
+KEKKA y at 1 実 1.1761060953140259
+KEKKA y at 5.6 実 5.7348198890686035
+KEKKA y at 0.5 実 0.6951020956039429
+KEKKA y at 1.5 実 1.8170139789581299
+KEKKA y at 5.6 実 5.755411982536316
+KEKKA y at 0.5 実 0.6929539442062378
+KEKKA y at 5 実 5.253145933151245
+KEKKA y at 0.5 実 0.7097289562225342
+KEKKA y at 3 実 3.149129033088684
+KEKKA y tap any 共有 (86.0, 73.0, 42.0, 38.0)
+KEKKA y at 1 実 1.1471730470657349
+KEKKA y at 1 実 1.1555190086364746
+KEKKA y tap any 絵本 (189.0, 14.0, 46.0, 42.0)
+KEKKA y at 5 実 5.220386028289795
+S ?y 6727 html  | 
+S ?y 6731 html fw | 
+S ?y 8062 html fw js ios | 
+S ?y 8621 DOMContentLoaded 
+S ?y 8766 load 
+S ?y 9126 pageshow 
+S ?y 9370 html js ios | 
+S ?y 88824 pointerdown SPAN.ic 201,419
+S ?y 88870 touchstart SPAN.ic
+S ?y 88875 touchend SPAN.ic
+S ?y 88875 pointerup SPAN.ic 201,419
+S ?y 96228 touchstart 本
+S ?y 96227 pointerdown 本 100,35
+S ?y 96278 pointerup 本 100,35
+S ?y 96278 touchend 本
+S ?y 96301 mousedown 本 100,35
+S ?y 96291 mouseover 本 100,35
+S ?y 96303 click 本 100,35
+S ?y 96360 html js ios sc yomu | 
+S ?y 97346 html js ios sc yomu | y mada im sh nar
+S ?y 97354 html js ios sc yomu | y im sh nar
+S ?y 97391 mouseover 本 100,35
+S ?y 100357 pointerdown CANVAS. 342,419
+S ?y 100360 touchstart CANVAS.
+S ?y 100944 pointerup DIV.y-stage 60,419
+S ?y 100945 touchend CANVAS.
+S ?y 102272 html js ios sc yomu | y im nar
+S ?y 102410 mouseover CANVAS. 100,35
+S ?y 103727 html js ios sc yomu | y im wide
+S ?y 103807 mouseover DIV.y-stage 100,35
+S ?y 107040 touchstart メニュー
+S ?y 107040 pointerdown メニュー 117,358
+S ?y 107110 pointerup メニュー 117,358
+S ?y 107111 touchend メニュー
+S ?y 107113 mouseover メニュー 117,358
+S ?y 107114 mousedown メニュー 117,358
+S ?y 107115 click メニュー 117,358
+S ?y 107116 html js ios sc yomu | y im wide sh
+S ?y 107161 mouseover DIV.y-stage 117,358
+S ?y 107362 mouseover 目次 117,358
+S ?y 108114 pointerdown 共有 257,28
+S ?y 108128 touchstart 共有
+S ?y 108177 pointerup 共有 257,28
+S ?y 108177 touchend 共有
+S ?y 108178 click 共有 257,28
+S ?y 108185 html js ios sc yomu | y im wide sh | 小窓
+S ?y 108229 mouseover DIV.bubw 117,358
+S ?y 109678 pointerdown DIV.bubw 699,241
+S ?y 109679 touchstart DIV.bubw
+S ?y 109743 pointerup DIV.bubw 699,241
+S ?y 109743 touchend DIV.bubw
+S ?y 109780 mousedown DIV.bubw 699,241
+S ?y 109797 click DIV.bubw 699,241
+S ?y 109798 html js ios sc yomu | y im wide sh
+S ?y 109952 mouseover DIV.y-stage 699,241
+S ?y 113192 html js ios sc yomu | y im wide
+S ?y 116753 pointerdown メニュー 117,358
+S ?y 116901 touchend メニュー
+S ?y 116892 pointerup メニュー 117,358
+S ?y 116906 mouseover メニュー 117,358
+S ?y 116912 mousedown メニュー 117,358
+S ?y 116759 touchstart メニュー
+S ?y 116918 click メニュー 117,358
+S ?y 117161 mouseover 目次 117,358
+S ?y 116926 html js ios sc yomu | y im wide sh
+S ?y 118229 pointerdown 印刷 288,28
+S ?y 118230 touchstart 印刷
+S ?y 118296 pointerup 印刷 288,28
+S ?y 118297 touchend 印刷
+S ?y 118305 html js ios sc yomu | y im wide sh | 小窓
+S ?y 118297 click 印刷 288,28
+S ?y 118447 mouseover DIV.bubw 117,358
+S ?y 119864 touchstart DIV.bubw
+S ?y 119864 pointerdown DIV.bubw 699,241
+S ?y 119943 pointerup DIV.bubw 699,241
+S ?y 119943 touchend DIV.bubw
+S ?y 119977 mousedown DIV.bubw 699,241
+S ?y 119990 click DIV.bubw 699,241
+S ?y 119991 html js ios sc yomu | y im wide sh
+S ?y 120161 mouseover DIV.y-stage 699,241
+S ?y 123300 html js ios sc yomu | y im wide
+S ?y 126012 pointerdown メニュー 117,358
+S ?y 126013 touchstart メニュー
+S ?y 126096 pointerup メニュー 117,358
+S ?y 126096 touchend メニュー
+S ?y 126097 mouseover メニュー 117,358
+S ?y 126098 mousedown メニュー 117,358
+S ?y 126101 html js ios sc yomu | y im wide sh
+S ?y 126099 click メニュー 117,358
+S ?y 126222 mouseover 目次 117,358
+S ?y 127149 pointerdown SELECT.y-lang 752,28
+S ?y 127149 touchstart SELECT.y-lang
+S ?y 127210 pointerup SELECT.y-lang 752,28
+S ?y 127211 touchend SELECT.y-lang
+S ?y 130320 touchstart CANVAS.
+S ?y 130316 pointerdown CANVAS. 350,241
+S ?y 130385 pointerup CANVAS. 350,241
+S ?y 130395 html js ios sc yomu | y im wide
+S ?y 130395 touchend CANVAS.
+S ?y 130540 mouseover メニュー 117,358
+S ?y 131104 html js ios sc yomu | y im wide sh
+S ?y 131227 mouseover 目次 117,358
+S ?y 136110 html js ios sc yomu | y im wide
+S ?y 136147 mouseover DIV.y-stage 117,358
+S ?y 136406 mouseover メニュー 117,358
+S ?y 137433 pointerdown メニュー 117,358
+S ?y 137434 touchstart メニュー
+S ?y 137480 pointerup メニュー 117,358
+S ?y 137480 touchend メニュー
+S ?y 137483 mousedown メニュー 117,358
+S ?y 137485 html js ios sc yomu | y im wide sh
+S ?y 137483 click メニュー 117,358
+S ?y 137690 mouseover 目次 117,358
+S ?y 138671 pointerdown 絵本 200,28
+S ?y 138671 touchstart 絵本
+S ?y 138728 pointerup 絵本 200,28
+S ?y 138728 touchend 絵本
+S ?y 138733 click 絵本 200,28
+S ?y 139024 html js ios sc yomu | y im wide sh mada
+S ?y 139069 mouseover ページ 117,358
+S ?y 139413 html js ios sc yomu | y im wide sh
+S ?y 142498 html js ios sc yomu | y im wide
+S ?y 142562 mouseover メニュー 117,358
+S ?y 144539 pointerdown メニュー 117,358
+S ?y 144540 touchstart メニュー
+S ?y 144596 pointerup メニュー 117,358
+S ?y 144596 touchend メニュー
+S ?y 144601 mousedown メニュー 117,358
+S ?y 144603 click メニュー 117,358
+S ?y 144605 html js ios sc yomu | y im wide sh
+S ?y 144819 mouseover ページ 117,358
+S ?y 145702 pointerdown オリジナル 98,28
+S ?y 145707 touchstart オリジナル
+S ?y 145760 pointerup オリジナル 98,28
+S ?y 145761 touchend オリジナル
+S ?y 145761 click オリジナル 98,28
+S ?y 145783 html js ios sc yomu | 
+S ?y 145821 popstate 
+S ?y 145863 mouseover BODY. 117,358
+S ?y 146267 html js ios | 
+S ?y 146479 mouseover HEADER.hero 117,104
+S ?y 155035 pointerdown 共有 45,92
+S ?y 155037 touchstart 共有
+S ?y 155095 pointerup 共有 45,92
+S ?y 155096 touchend 共有
+S ?y 155098 mouseover 共有 45,92
+S ?y 155100 mousedown 共有 45,92
+S ?y 155102 click 共有 45,92
+S ?y 155127 html js ios |  | 小窓
+S ?y 155236 mouseover DIV.bubw 45,92
+S ?y 156665 pointerdown DIV.bubw 637,241
+S ?y 156665 touchstart DIV.bubw
+S ?y 156744 pointerup DIV.bubw 637,241
+S ?y 156745 touchend DIV.bubw
+S ?y 156781 mousedown DIV.bubw 637,241
+S ?y 156787 click DIV.bubw 637,241
+S ?y 156789 html js ios | 
+S ?y 156954 mouseover HEADER.hero 637,241
+S ?y 162931 pointerdown 絵本 150,35
+S ?y 162933 touchstart 絵本
+S ?y 162996 pointerup 絵本 150,35
+S ?y 162996 touchend 絵本
+S ?y 162997 click 絵本 150,35
+S ?y 163022 html js ios sc yomu | 
+S ?y 163254 html js ios sc yomu | y wide mada im sh
+S ?y 163433 html js ios sc yomu | y wide im sh
+S ?y 163272 mouseover DIV.y-stage 637,241
+S ?y 168226 html js ios sc yomu | y wide im
+S ?y 169236 html js ios sc yomu | y nar
