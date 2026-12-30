@@ -1,3 +1,6 @@
-# 調べ物（2026-12-31）：横向きの iPhone で、「メニュー」で帯を出して、すぐ共有を押すと小窓が出るか。人が押す速さで（名前で探すと何秒もかかり、帯が5秒で隠れる）。場所は iPhone 17（874×402）の物
+# 横向きの iPhone で、上の端のボタンが押せるか（2026-12-31）。Safari が棒を隠している時、上の端 30〜50px は「棒を出す所」に使われ、押した（click）が来ない（src/pdfui.js の osu で直した）。
+# 帯は5秒で隠れるので、名前で探さずに、場所ですぐ押す。場所は iPhone 17（874×402）の物。Safari のタブは1つだけにしておく（2つ以上あると、横で棒が隠れない）
 . ./_kiroku.sh
-U="http://localhost:8124/ja/?y"; go y "tap any 本;at 3;swipe left;at 1.6;turn landscape;at 3;$(for i in 1 2 3 4; do printf 'point 0.134 0.89;at 0.5;point 0.294 0.07;at 1;point 0.8 0.6;at 5.6;'; done)at 0.1"; kiroku y
+U="http://localhost:8124/ja/?y"; M="point 0.134 0.89;at 0.5"; E="at 1;point 0.8 0.6;at 5.6"
+# 読む画面：共有（真ん中・下の方・上の方の高さ）→ 印刷 → 言語 → 絵本 → 元のページ。その後、元のページの上の端のボタン（共有・小窓の1行目・本）
+go y "tap any 本;at 3;swipe left;at 1.6;turn landscape;at 3;$M;point 0.294 0.07;$E;$M;point 0.294 0.1;$E;$M;point 0.294 0.035;$E;$M;point 0.33 0.07;$E;$M;point 0.93 0.07;at 1.5;point 0.4 0.6;at 5.6;$M;point 0.177 0.07;at 4;$M;point 0.05 0.07;at 3;point 0.09 0.19;at 1;point 0.09 0.05;at 0.7;point 0.8 0.6;at 1"; kiroku y
