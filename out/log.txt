@@ -1,0 +1,174 @@
+    versionName=133.0.6943.137
+16
+Chrome の口が開くまで 8 秒
+はじめ {"dvh":760,"svh":760,"lvh":816,"ins":760,"yh":null,"vv":760,"sy":0,"iw":412,"ih":760,"scr":"412x915","fs":false,"y":null,"book":null,"up":null,"no":null} mCurrentFocus=Window{29313f8 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+23.161 15% 31 枚 []
+34.959 34% 40 枚 []
+42.877 47% 43 枚 []
+51.078 63% 46 枚 []
+59.153 79% 49 枚 []
+68.654 95% 52 枚 []
+76.495 undefined 52 枚 []
+保存の後 {"dvh":760,"svh":760,"lvh":816,"ins":760,"yh":null,"vv":760,"sy":0,"iw":412,"ih":760,"scr":"412x915","fs":false,"y":null,"book":null,"up":null,"no":null} mCurrentFocus=Window{29313f8 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+total 47584
+-rwxrwx--- 1 u0_a210 media_rw  395464 2026-12-30 14:25 心の正体-01.jpg
+-rwxrwx--- 1 u0_a210 media_rw  203387 2026-12-30 14:25 心の正体-02.jpg
+-rwxrwx--- 1 u0_a210 media_rw  320238 2026-12-30 14:25 心の正体-03.jpg
+-rwxrwx--- 1 u0_a210 media_rw  336160 2026-12-30 14:25 心の正体-04.jpg
+-rwxrwx--- 1 u0_a210 media_rw  354936 2026-12-30 14:25 心の正体-05.jpg
+-rwxrwx--- 1 u0_a210 media_rw  268616 2026-12-30 14:25 心の正体-06.jpg
+-rwxrwx--- 1 u0_a210 media_rw  756133 2026-12-30 14:25 心の正体-07.jpg
+-rwxrwx--- 1 u0_a210 media_rw  229815 2026-12-30 14:25 心の正体-08.jpg
+-rwxrwx--- 1 u0_a210 media_rw  697183 2026-12-30 14:25 心の正体-09.jpg
+-rwxrwx--- 1 u0_a210 media_rw  809404 2026-12-30 14:25 心の正体-10.jpg
+-rwxrwx--- 1 u0_a210 media_rw  542123 2026-12-30 14:25 心の正体-11.jpg
+-rwxrwx--- 1 u0_a210 media_rw  275966 2026-12-30 14:25 心の正体-12.jpg
+-rwxrwx--- 1 u0_a210 media_rw  228070 2026-12-30 14:25 心の正体-13.jpg
+-rwxrwx--- 1 u0_a210 media_rw  745263 2026-12-30 14:25 心の正体-14.jpg
+-rwxrwx--- 1 u0_a210 media_rw  829197 2026-12-30 14:25 心の正体-15.jpg
+-rwxrwx--- 1 u0_a210 media_rw  399998 2026-12-30 14:25 心の正体-16.jpg
+-rwxrwx--- 1 u0_a210 media_rw  866911 2026-12-30 14:25 心の正体-17.jpg
+-rwxrwx--- 1 u0_a210 media_rw  880748 2026-12-30 14:25 心の正体-18.jpg
+-rwxrwx--- 1 u0_a210 media_rw  914817 2026-12-30 14:25 心の正体-19.jpg
+-rwxrwx--- 1 u0_a210 media_rw  704486 2026-12-30 14:25 心の正体-20.jpg
+-rwxrwx--- 1 u0_a210 media_rw  597917 2026-12-30 14:25 心の正体-21.jpg
+-rwxrwx--- 1 u0_a210 media_rw  212475 2026-12-30 14:25 心の正体-22.jpg
+-rwxrwx--- 1 u0_a210 media_rw  518001 2026-12-30 14:25 心の正体-23.jpg
+-rwxrwx--- 1 u0_a210 media_rw  263136 2026-12-30 14:25 心の正体-24.jpg
+-rwxrwx--- 1 u0_a210 media_rw  781656 2026-12-30 14:25 心の正体-25.jpg
+-rwxrwx--- 1 u0_a210 media_rw  758490 2026-12-30 14:25 心の正体-26.jpg
+-rwxrwx--- 1 u0_a210 media_rw  413811 2026-12-30 14:25 心の正体-27.jpg
+-rwxrwx--- 1 u0_a210 media_rw  467219 2026-12-30 14:25 心の正体-28.jpg
+-rwxrwx--- 1 u0_a210 media_rw  681307 2026-12-30 14:25 心の正体-29.jpg
+-rwxrwx--- 1 u0_a210 media_rw  758350 2026-12-30 14:25 心の正体-30.jpg
+-rwxrwx--- 1 u0_a210 media_rw  795724 2026-12-30 14:25 心の正体-31.jpg
+-rwxrwx--- 1 u0_a210 media_rw  713902 2026-12-30 14:25 心の正体-32.jpg
+-rwxrwx--- 1 u0_a210 media_rw  628135 2026-12-30 14:25 心の正体-33.jpg
+-rwxrwx--- 1 u0_a210 media_rw  444392 2026-12-30 14:25 心の正体-34.jpg
+-rwxrwx--- 1 u0_a210 media_rw  216183 2026-12-30 14:25 心の正体-35.jpg
+-rwxrwx--- 1 u0_a210 media_rw  737254 2026-12-30 14:25 心の正体-36.jpg
+-rwxrwx--- 1 u0_a210 media_rw  303897 2026-12-30 14:25 心の正体-37.jpg
+-rwxrwx--- 1 u0_a210 media_rw  477560 2026-12-30 14:25 心の正体-38.jpg
+-rwxrwx--- 1 u0_a210 media_rw  211627 2026-12-30 14:25 心の正体-39.jpg
+-rwxrwx--- 1 u0_a210 media_rw  625416 2026-12-30 14:25 心の正体-40.jpg
+-rwxrwx--- 1 u0_a210 media_rw 1218647 2026-12-30 14:25 心の正体_絵本-01.jpg
+-rwxrwx--- 1 u0_a210 media_rw 2400206 2026-12-30 14:25 心の正体_絵本-02.jpg
+-rwxrwx--- 1 u0_a210 media_rw 2953270 2026-12-30 14:25 心の正体_絵本-03.jpg
+-rwxrwx--- 1 u0_a210 media_rw 2243659 2026-12-30 14:25 心の正体_絵本-04.jpg
+-rwxrwx--- 1 u0_a210 media_rw 3759520 2026-12-30 14:25 心の正体_絵本-05.jpg
+-rwxrwx--- 1 u0_a210 media_rw 2627226 2026-12-30 14:25 心の正体_絵本-06.jpg
+-rwxrwx--- 1 u0_a210 media_rw 2283782 2026-12-30 14:25 心の正体_絵本-07.jpg
+-rwxrwx--- 1 u0_a210 media_rw 1985478 2026-12-30 14:25 心の正体_絵本-08.jpg
+-rwxrwx--- 1 u0_a210 media_rw 2019720 2026-12-30 14:25 心の正体_絵本-09.jpg
+-rwxrwx--- 1 u0_a210 media_rw 2328729 2026-12-30 14:25 心の正体_絵本-10.jpg
+-rwxrwx--- 1 u0_a210 media_rw 2340585 2026-12-30 14:26 心の正体_絵本-11.jpg
+-rwxrwx--- 1 u0_a210 media_rw  878347 2026-12-30 14:26 心の正体_絵本-12.jpg
+
+撮った日時の順
+Row: 0 _display_name=心の正体-01.jpg, datetaken=1798628460000, date_added=1798640701, date_modified=1798640701
+Row: 1 _display_name=心の正体-02.jpg, datetaken=1798628520000, date_added=1798640702, date_modified=1798640702
+Row: 2 _display_name=心の正体-03.jpg, datetaken=1798628580000, date_added=1798640702, date_modified=1798640702
+Row: 3 _display_name=心の正体-04.jpg, datetaken=1798628640000, date_added=1798640702, date_modified=1798640702
+Row: 4 _display_name=心の正体-05.jpg, datetaken=1798628700000, date_added=1798640703, date_modified=1798640703
+Row: 5 _display_name=心の正体-06.jpg, datetaken=1798628760000, date_added=1798640703, date_modified=1798640703
+Row: 6 _display_name=心の正体-07.jpg, datetaken=1798628820000, date_added=1798640704, date_modified=1798640704
+Row: 7 _display_name=心の正体-08.jpg, datetaken=1798628880000, date_added=1798640704, date_modified=1798640704
+Row: 8 _display_name=心の正体-09.jpg, datetaken=1798628940000, date_added=1798640704, date_modified=1798640705
+Row: 9 _display_name=心の正体-10.jpg, datetaken=1798629000000, date_added=1798640706, date_modified=1798640706
+Row: 10 _display_name=心の正体-11.jpg, datetaken=1798629060000, date_added=1798640707, date_modified=1798640707
+Row: 11 _display_name=心の正体-12.jpg, datetaken=1798629120000, date_added=1798640708, date_modified=1798640708
+Row: 12 _display_name=心の正体-13.jpg, datetaken=1798629180000, date_added=1798640708, date_modified=1798640708
+Row: 13 _display_name=心の正体-14.jpg, datetaken=1798629240000, date_added=1798640709, date_modified=1798640709
+Row: 14 _display_name=心の正体-15.jpg, datetaken=1798629300000, date_added=1798640709, date_modified=1798640709
+Row: 15 _display_name=心の正体-16.jpg, datetaken=1798629360000, date_added=1798640710, date_modified=1798640710
+Row: 16 _display_name=心の正体-17.jpg, datetaken=1798629420000, date_added=1798640711, date_modified=1798640711
+Row: 17 _display_name=心の正体-18.jpg, datetaken=1798629480000, date_added=1798640711, date_modified=1798640711
+Row: 18 _display_name=心の正体-19.jpg, datetaken=1798629540000, date_added=1798640712, date_modified=1798640712
+Row: 19 _display_name=心の正体-20.jpg, datetaken=1798629600000, date_added=1798640713, date_modified=1798640713
+Row: 20 _display_name=心の正体-21.jpg, datetaken=1798629660000, date_added=1798640713, date_modified=1798640713
+Row: 21 _display_name=心の正体-22.jpg, datetaken=1798629720000, date_added=1798640714, date_modified=1798640714
+Row: 22 _display_name=心の正体-23.jpg, datetaken=1798629780000, date_added=1798640715, date_modified=1798640715
+Row: 23 _display_name=心の正体-24.jpg, datetaken=1798629840000, date_added=1798640715, date_modified=1798640715
+Row: 24 _display_name=心の正体-25.jpg, datetaken=1798629900000, date_added=1798640716, date_modified=1798640716
+Row: 25 _display_name=心の正体-26.jpg, datetaken=1798629960000, date_added=1798640716, date_modified=1798640716
+Row: 26 _display_name=心の正体-27.jpg, datetaken=1798630020000, date_added=1798640717, date_modified=1798640717
+Row: 27 _display_name=心の正体-28.jpg, datetaken=1798630080000, date_added=1798640718, date_modified=1798640718
+Row: 28 _display_name=心の正体-29.jpg, datetaken=1798630140000, date_added=1798640718, date_modified=1798640718
+Row: 29 _display_name=心の正体-30.jpg, datetaken=1798630200000, date_added=1798640719, date_modified=1798640719
+Row: 30 _display_name=心の正体-31.jpg, datetaken=1798630260000, date_added=1798640719, date_modified=1798640720
+Row: 31 _display_name=心の正体-32.jpg, datetaken=1798630320000, date_added=1798640720, date_modified=1798640720
+Row: 32 _display_name=心の正体-33.jpg, datetaken=1798630380000, date_added=1798640721, date_modified=1798640722
+Row: 33 _display_name=心の正体-34.jpg, datetaken=1798630440000, date_added=1798640722, date_modified=1798640722
+Row: 34 _display_name=心の正体-35.jpg, datetaken=1798630500000, date_added=1798640723, date_modified=1798640723
+Row: 35 _display_name=心の正体-36.jpg, datetaken=1798630560000, date_added=1798640724, date_modified=1798640724
+Row: 36 _display_name=心の正体-37.jpg, datetaken=1798630620000, date_added=1798640725, date_modified=1798640725
+Row: 37 _display_name=心の正体-38.jpg, datetaken=1798630680000, date_added=1798640725, date_modified=1798640725
+Row: 38 _display_name=心の正体-39.jpg, datetaken=1798630740000, date_added=1798640726, date_modified=1798640726
+Row: 39 _display_name=心の正体-40.jpg, datetaken=1798630800000, date_added=1798640727, date_modified=1798640727
+Row: 40 _display_name=心の正体_絵本-01.jpg, datetaken=1798635660000, date_added=1798640733, date_modified=1798640733
+Row: 41 _display_name=心の正体_絵本-02.jpg, datetaken=1798635720000, date_added=1798640736, date_modified=1798640736
+Row: 42 _display_name=心の正体_絵本-03.jpg, datetaken=1798635780000, date_added=1798640739, date_modified=1798640739
+Row: 43 _display_name=心の正体_絵本-04.jpg, datetaken=1798635840000, date_added=1798640741, date_modified=1798640741
+Row: 44 _display_name=心の正体_絵本-05.jpg, datetaken=1798635900000, date_added=1798640744, date_modified=1798640744
+Row: 45 _display_name=心の正体_絵本-06.jpg, datetaken=1798635960000, date_added=1798640747, date_modified=1798640747
+Row: 46 _display_name=心の正体_絵本-07.jpg, datetaken=1798636020000, date_added=1798640749, date_modified=1798640750
+Row: 47 _display_name=心の正体_絵本-08.jpg, datetaken=1798636080000, date_added=1798640752, date_modified=1798640752
+Row: 48 _display_name=心の正体_絵本-09.jpg, datetaken=1798636140000, date_added=1798640756, date_modified=1798640756
+Row: 49 _display_name=心の正体_絵本-10.jpg, datetaken=1798636200000, date_added=1798640758, date_modified=1798640758
+Row: 50 _display_name=心の正体_絵本-11.jpg, datetaken=1798636260000, date_added=1798640761, date_modified=1798640761
+Row: 51 _display_name=心の正体_絵本-12.jpg, datetaken=1798636320000, date_added=1798640763, date_modified=1798640763
+
+入れた順
+Row: 0 _display_name=心の正体-01.jpg date_added=1798640701
+Row: 1 _display_name=心の正体-02.jpg date_added=1798640702
+Row: 2 _display_name=心の正体-03.jpg date_added=1798640702
+Row: 3 _display_name=心の正体-04.jpg date_added=1798640702
+Row: 4 _display_name=心の正体-05.jpg date_added=1798640703
+Row: 5 _display_name=心の正体-06.jpg date_added=1798640703
+Row: 6 _display_name=心の正体-07.jpg date_added=1798640704
+Row: 7 _display_name=心の正体-08.jpg date_added=1798640704
+Row: 8 _display_name=心の正体-09.jpg date_added=1798640704
+Row: 9 _display_name=心の正体-10.jpg date_added=1798640706
+Row: 10 _display_name=心の正体-11.jpg date_added=1798640707
+Row: 11 _display_name=心の正体-12.jpg date_added=1798640708
+Row: 12 _display_name=心の正体-13.jpg date_added=1798640708
+Row: 13 _display_name=心の正体-14.jpg date_added=1798640709
+Row: 14 _display_name=心の正体-15.jpg date_added=1798640709
+Row: 15 _display_name=心の正体-16.jpg date_added=1798640710
+Row: 16 _display_name=心の正体-17.jpg date_added=1798640711
+Row: 17 _display_name=心の正体-18.jpg date_added=1798640711
+Row: 18 _display_name=心の正体-19.jpg date_added=1798640712
+Row: 19 _display_name=心の正体-20.jpg date_added=1798640713
+Row: 20 _display_name=心の正体-21.jpg date_added=1798640713
+Row: 21 _display_name=心の正体-22.jpg date_added=1798640714
+Row: 22 _display_name=心の正体-23.jpg date_added=1798640715
+Row: 23 _display_name=心の正体-24.jpg date_added=1798640715
+Row: 24 _display_name=心の正体-25.jpg date_added=1798640716
+Row: 25 _display_name=心の正体-26.jpg date_added=1798640716
+Row: 26 _display_name=心の正体-27.jpg date_added=1798640717
+Row: 27 _display_name=心の正体-28.jpg date_added=1798640718
+Row: 28 _display_name=心の正体-29.jpg date_added=1798640718
+Row: 29 _display_name=心の正体-30.jpg date_added=1798640719
+Row: 30 _display_name=心の正体-31.jpg date_added=1798640719
+Row: 31 _display_name=心の正体-32.jpg date_added=1798640720
+Row: 32 _display_name=心の正体-33.jpg date_added=1798640721
+Row: 33 _display_name=心の正体-34.jpg date_added=1798640722
+Row: 34 _display_name=心の正体-35.jpg date_added=1798640723
+Row: 35 _display_name=心の正体-36.jpg date_added=1798640724
+Row: 36 _display_name=心の正体-37.jpg date_added=1798640725
+Row: 37 _display_name=心の正体-38.jpg date_added=1798640725
+Row: 38 _display_name=心の正体-39.jpg date_added=1798640726
+Row: 39 _display_name=心の正体-40.jpg date_added=1798640727
+Row: 40 _display_name=心の正体_絵本-01.jpg date_added=1798640733
+Row: 41 _display_name=心の正体_絵本-02.jpg date_added=1798640736
+Row: 42 _display_name=心の正体_絵本-03.jpg date_added=1798640739
+Row: 43 _display_name=心の正体_絵本-04.jpg date_added=1798640741
+Row: 44 _display_name=心の正体_絵本-05.jpg date_added=1798640744
+Row: 45 _display_name=心の正体_絵本-06.jpg date_added=1798640747
+Row: 46 _display_name=心の正体_絵本-07.jpg date_added=1798640749
+Row: 47 _display_name=心の正体_絵本-08.jpg date_added=1798640752
+Row: 48 _display_name=心の正体_絵本-09.jpg date_added=1798640756
+Row: 49 _display_name=心の正体_絵本-10.jpg date_added=1798640758
+Row: 50 _display_name=心の正体_絵本-11.jpg date_added=1798640761
+Row: 51 _display_name=心の正体_絵本-12.jpg date_added=1798640763
+
