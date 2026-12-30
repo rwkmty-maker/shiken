@@ -1,0 +1,60 @@
+15.8.3
+Xcode 26.3
+iOS26.2_iPhone_17 http://localhost:8000/ja/
+KEKKA t_hon tap any 本 (77.0, 76.0, 46.0, 42.0)
+KEKKA t_hon at 3 実 4.159433007240295
+KEKKA t_hon at 1.8 実 1.973167061805725
+KEKKA t_hon at 1.8 実 1.9879779815673828
+KEKKA t_hon maybe button メニュー (10.0, 739.0, 91.0, 34.0)
+KEKKA t_hon at 0.8 実 0.9928900003433228
+KEKKA t_hon tap button ページ一覧 3 / 40 (314.0, 730.0, 77.0, 40.0)
+KEKKA t_hon at 2.5 実 2.6809029579162598
+KEKKA t_hon tap button ページ 9 半径１メートルの円の中 (144.0, 1112.0, 114.0, 197.0)
+KEKKA t_hon at 2.5 実 2.7299729585647583
+KEKKA t_hon tap button 元のページに戻る 3 (12.0, 630.0, 62.0, 44.0)
+KEKKA t_hon at 2.5 実 2.638206958770752
+KEKKA t_hon pinch 2 (0.0, 0.0, 402.0, 874.0)
+KEKKA t_hon at 1.5 実 1.6949249505996704
+KEKKA t_hon at 1.2 実 1.3531689643859863
+KEKKA t_hon at 1.2 実 1.359805941581726
+KEKKA t_hon at 2.5 実 2.669724941253662
+KEKKA u_ehon tap any 絵本 (127.0, 76.0, 46.0, 42.0)
+KEKKA u_ehon at 3.5 実 4.090283989906311
+KEKKA u_ehon at 2 実 2.234479069709778
+KEKKA u_ehon at 2 実 2.302919030189514
+KEKKA u_ehon tap button ページ一覧 2 / 10 (263.0, 730.0, 77.0, 40.0)
+KEKKA u_ehon at 3 実 3.2741140127182007
+KEKKA u_ehon tap button ページ 4 (16.0, 500.0, 178.0, 168.0)
+KEKKA u_ehon at 3 実 3.2729790210723877
+KEKKA u_ehon tap button 元のページに戻る 2 (12.0, 670.0, 61.0, 44.0)
+KEKKA u_ehon at 2.5 実 2.775972008705139
+KEKKA u_ehon tap any 拡大 (348.0, 731.0, 42.0, 38.0)
+KEKKA u_ehon at 2 実 2.227998971939087
+KEKKA u_ehon at 3 実 3.1920679807662964
+KEKKA u_ehon at 3 実 3.2217299938201904
+KEKKA u_ehon tap any 拡大 (348.0, 731.0, 42.0, 38.0)
+KEKKA u_ehon at 1.5 実 1.8015040159225464
+KEKKA u_ehon at 3 実 3.2909621000289917
+KEKKA u_ehon maybe button メニュー (72.0, 341.0, 91.0, 34.0)
+KEKKA u_ehon at 0.8 実 1.0776859521865845
+KEKKA u_ehon tap any 拡大 (758.0, 339.0, 42.0, 38.0)
+KEKKA u_ehon at 2 実 2.2482060194015503
+KEKKA u_ehon at 3 実 3.2256360054016113
+KEKKA u_ehon maybe button メニュー (72.0, 341.0, 91.0, 34.0)
+KEKKA u_ehon at 0.8 実 1.005774974822998
+KEKKA u_ehon tap any 拡大 (758.0, 339.0, 42.0, 38.0)
+KEKKA u_ehon at 1.5 実 1.7430399656295776
+KEKKA u_ehon at 2.5 実 2.7964630126953125
+KEKKA p_hon tap any 本 (77.0, 76.0, 46.0, 42.0)
+KEKKA p_hon at 3 実 3.3799800872802734
+KEKKA p_hon at 1.8 実 1.9481890201568604
+KEKKA p_hon at 1.8 実 1.9556440114974976
+KEKKA p_hon at 1.8 実 1.9577500820159912
+KEKKA p_hon pinch 1.6 思い出さない 13 (43.0, 325.0, 316.0, 25.0)
+KEKKA p_hon at 1.5 実 1.6778240203857422
+KEKKA p_hon pinch 0.4 思い出さない 13 (0.0, 311.0, 682.0, 54.0)
+KEKKA p_hon at 1.5 実 1.691275954246521
+KEKKA p_hon pinch 0.4 思い出さない 13 (43.0, 325.0, 316.0, 25.0)
+KEKKA p_hon at 1.5 実 1.786010980606079
+KEKKA p_hon pinch 2 思い出さない 13 (43.0, 325.0, 316.0, 25.0)
+KEKKA p_hon at 1.5 実 1.7085819244384766
