@@ -18,10 +18,10 @@ jobs:
       - uses: actions/checkout@v6
       - run: |
           sudo systemsetup -settimezone Asia/Tokyo >/dev/null 2>&1; date
-          git clone -q --depth 1 -b page "https://github.com/${{ github.repository }}" /tmp/kp && cd /tmp/kp/page && (nohup python3 -m http.server 8000 >/tmp/http.txt 2>&1 &)
+          P=page; [ "$GITHUB_REF_NAME" = main ] || P=page-$GITHUB_REF_NAME; git clone -q --depth 1 -b $P "https://github.com/${{ github.repository }}" /tmp/kp && cd /tmp/kp/page && (nohup python3 -m http.server 8000 >/tmp/http.txt 2>&1 &)
           sleep 3; curl -sI http://localhost:8000/ja/ | head -1
       - run: bash iphone/run.sh
       - if: always()
         run: |
-          B=out-iphone-$(echo "$DEV" | tr -cd 'A-Za-z0-9')-$OS; mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=mac -c user.email=mac@example.invalid commit -qm kekka
+          E=; [ "$GITHUB_REF_NAME" = main ] || E=$GITHUB_REF_NAME-; B=out-${E}iphone-$(echo "$DEV" | tr -cd 'A-Za-z0-9')-$OS; mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=mac -c user.email=mac@example.invalid commit -qm kekka
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"
