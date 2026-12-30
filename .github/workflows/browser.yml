@@ -5,7 +5,7 @@ on:
 permissions: { contents: read }
 jobs:
   t:
-    strategy: { fail-fast: false, matrix: { br: [webkit, firefox], sc: ["check_tsukai.py B ja", "check_tojiru.py B", "check_yubi.py B ja", "check_yubi.py B ar"] } }
+    strategy: { fail-fast: false, matrix: { br: [webkit, firefox], sc: ["check_full.py B ja", "check_full.py B en", "check_full.py B ar", "check_hon.py ugoki B ja,ar", "check_tsukai.py B ar"] } }
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env: { BR: "${{ matrix.br }}", SC: "${{ matrix.sc }}" }
@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.13" }
       - run: |
-          E=${GITHUB_REF_NAME#browser-}; P=page; [ "$E" = main ] || P=page-$E; git clone -q --depth 1 -b $P "https://github.com/${{ github.repository }}" /tmp/kp; mkdir -p browser/.build; ln -s /tmp/kp/page browser/.build/full
-          pip install -q playwright; (cd browser && npm i --silent --no-save fflate@0.8.4); python -m playwright install --with-deps $BR
+          E=${GITHUB_REF_NAME#browser-}; P=page-awase; git clone -q --depth 1 -b $P "https://github.com/${{ github.repository }}" /tmp/kp; mkdir -p browser/.build; ln -s /tmp/kp/page browser/.build/full
+          pip install -q playwright pymupdf pillow numpy opencv-python-headless; (cd browser && npm i --silent --no-save fflate@0.8.4); python -m playwright install --with-deps $BR
       - run: cd browser && python tools/allin/${SC/ B/ $BR}
-        env: { JOBS: "3" }
+        env: { JOBS: "3", CHECK_ONLY: "keep,share,print,kami,rows,menu" }
