@@ -1,0 +1,24 @@
+    versionName=133.0.6943.137
+16
+Chrome の口が開くまで 22 秒
+はじめ {"dvh":782,"svh":782,"lvh":839,"ins":782,"yh":null,"vv":782,"sy":0,"iw":412,"ih":782,"scr":"412x915","fs":false,"y":null,"book":null,"up":null,"no":null} mCurrentFocus=Window{6884138 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+warning 知らせ resize 3129 visible true kami=false
+warning 知らせ print を呼ぶ 24777 visible true kami=true
+warning 知らせ beforeprint 24785 visible true kami=true
+warning 知らせ afterprint 24942 visible true kami=true
+warning 知らせ print から戻った 24943 visible true kami=true
+warning 知らせ resize 26454 visible true kami=true
+warning 知らせ resize 26734 visible true kami=true
+hon mCurrentFocus=Window{cf79cfd u0 com.android.printspooler/com.android.printspooler.ui.PrintActivity}
+warning 知らせ beforeprint 27487 visible true kami=true
+warning 知らせ afterprint 31592 visible true kami=true
+本の印刷をやめた後 {"dvh":782,"svh":782,"lvh":839,"ins":782,"yh":782,"vv":782,"sy":0,"iw":412,"ih":782,"scr":"412x915","fs":false,"y":"y nar","book":[404,646],"up":false,"no":"1 / 40"} mCurrentFocus=Window{6884138 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+kami true
+warning 知らせ print を呼ぶ 98196 visible true kami=true
+warning 知らせ beforeprint 98197 visible true kami=true
+warning 知らせ afterprint 98236 visible true kami=true
+warning 知らせ print から戻った 98236 visible true kami=true
+ehon mCurrentFocus=Window{1c5ce72 u0 com.android.printspooler/com.android.printspooler.ui.PrintActivity}
+warning 知らせ beforeprint 99833 visible true kami=true
+warning 知らせ afterprint 100455 visible true kami=true
+kami true
