@@ -1,0 +1,16 @@
+15.8.3
+Xcode 16.4
+iOS18.5_iPad_(A16) http://localhost:8000/ja/
+KEKKA p_hon tap any 本 (98.0, 90.0, 49.0, 43.0)
+KEKKA p_hon at 3 実 3.4434080123901367
+KEKKA p_hon at 1.8 実 2.0591059923171997
+KEKKA p_hon at 1.8 実 1.9793720245361328
+KEKKA p_hon at 1.8 実 2.0143420696258545
+KEKKA p_hon pinch 1.6 思い出さない 13 (174.0, 508.0, 473.0, 37.0)
+KEKKA p_hon at 1.5 実 1.6979080438613892
+KEKKA p_hon pinch 0.4 思い出さない 13 (0.0, 490.0, 954.0, 75.0)
+KEKKA p_hon at 1.5 実 1.7011699676513672
+KEKKA p_hon pinch 0.4 思い出さない 13 (174.0, 508.0, 473.0, 37.0)
+KEKKA p_hon at 1.5 実 1.7672439813613892
+KEKKA p_hon pinch 2 思い出さない 13 (174.0, 508.0, 473.0, 37.0)
+KEKKA p_hon at 1.5 実 1.6795060634613037
