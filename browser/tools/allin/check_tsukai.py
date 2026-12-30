@@ -133,8 +133,8 @@ def one(a):
             J(f'K.pinch({cx},{cy},150,20,0,0)')
             g.wait_for_timeout(600)
             want(at('縮め過ぎると、元の大きさに戻る'), (round(J('K.z()'), 3), J("K.q('.y').classList.contains('zm')")), (1, False))
-            B2 = J("(()=>{K.q('.y-book').getAnimations&&0;return K.q('.y-book').style.transform})()")
-            want(at('元の場所に戻る'), 'scale(1)' in B2 and ', 0px)' in B2, True)
+            B2 = J("(()=>{const m=new DOMMatrix(getComputedStyle(K.q('.y-book')).transform);return [m.a,Math.round(m.f)]})()")
+            want(at('元の場所に戻る'), B2, [1, 0])
             if tag in ('板', 'PC') or k == 'ehon':
                 J("K.q('.y-zb').click()")
                 g.wait_for_timeout(700)
