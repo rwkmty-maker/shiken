@@ -1,0 +1,29 @@
+    versionName=133.0.6943.137
+16
+Chrome の口が開くまで 14 秒
+はじめ {"dvh":782,"svh":782,"lvh":839,"ins":782,"yh":null,"vv":782,"sy":0,"iw":412,"ih":782,"scr":"412x915","fs":false,"y":null,"book":null,"up":null,"no":null} mCurrentFocus=Window{f39dbca u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+pdf {"dvh":863,"svh":863,"lvh":863,"ins":863,"yh":863,"vv":863,"sy":0,"iw":412,"ih":863,"scr":"412x915","fs":true,"y":"y nar","book":[404,646],"up":false,"no":"1 / 40"} mCurrentFocus=Window{f39dbca u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+2回めくる 3 / 40 ｜  ｜ 1.00 ｜ 0
+一覧 3 / 40 ｜  ｜ 1.00 ｜ 10
+飛ぶ 7 / 40 ｜ 戻る 3 ｜ 1.00 ｜ 15
+戻る 3 / 40 ｜ 戻る 7 ｜ 1.00 ｜ 15
+拡大 3 / 40 ｜ 戻る 7 ｜ 2.66 ｜ 15
+拡大したまま次へ 4 / 40 ｜ 戻る 7 ｜ 2.66 ｜ 15
+元の大きさ 4 / 40 ｜ 戻る 7 ｜ 1.00 ｜ 15
+横 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y bk wide im","book":[516,412],"up":false,"no":"4–5 / 40"} mCurrentFocus=Window{f39dbca u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+横で拡大 4–5 / 40 ｜ 戻る 6–7 ｜ 2.21 ｜ 15
+縦 4 / 40 ｜ 戻る 7 ｜ 1.00 ｜ 15
+ehon {"dvh":863,"svh":863,"lvh":863,"ins":863,"yh":863,"vv":863,"sy":0,"iw":412,"ih":863,"scr":"412x915","fs":true,"y":"y nar","book":[404,332],"up":false,"no":"– / 10"} mCurrentFocus=Window{f39dbca u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+2回めくる 2 / 10 ｜  ｜ 1.00 ｜ 0
+一覧 2 / 10 ｜  ｜ 1.00 ｜ 12
+飛ぶ 6 / 10 ｜ 戻る 2 ｜ 1.00 ｜ 12
+戻る 2 / 10 ｜ 戻る 6 ｜ 1.00 ｜ 12
+拡大 2 / 10 ｜ 戻る 6 ｜ 2.66 ｜ 12
+拡大したまま次へ 3 / 10 ｜ 戻る 6 ｜ 2.66 ｜ 12
+元の大きさ 3 / 10 ｜ 戻る 6 ｜ 1.00 ｜ 12
+文に寄る 3 / 10 ｜ 戻る 6 ｜ 3.25 ｜ 12
+次の文へ 4 / 10 ｜ 戻る 6 ｜ 3.25 ｜ 12
+横 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y bk wide im","book":[500,412],"up":false,"no":"4 / 10"} mCurrentFocus=Window{f39dbca u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+横で拡大 4 / 10 ｜ 戻る 6 ｜ 2.21 ｜ 12
+縦 4 / 10 ｜ 戻る 6 ｜ 1.00 ｜ 12
+画面を点けたまま true
