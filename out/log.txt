@@ -1,0 +1,48 @@
+    versionName=133.0.6943.137
+16
+Chrome の口が開くまで 10 秒
+はじめ {"dvh":782,"svh":782,"lvh":839,"ins":782,"yh":null,"vv":782,"sy":0,"iw":412,"ih":782,"scr":"412x915","fs":false,"y":null,"book":null,"up":null,"no":null} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+絵本 {"dvh":863,"svh":863,"lvh":863,"ins":863,"yh":863,"vv":863,"sy":0,"iw":412,"ih":863,"scr":"412x915","fs":true,"y":"y nar","book":[404,332],"up":false,"no":"– / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+めくる {"dvh":863,"svh":863,"lvh":863,"ins":863,"yh":863,"vv":863,"sy":0,"iw":412,"ih":863,"scr":"412x915","fs":true,"y":"y nar","book":[404,332],"up":false,"no":"1 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+横 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im","book":[500,412],"up":false,"no":"1 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+横でめくる {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im","book":[500,412],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+全画面をやめる {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im zm","book":[1004,827],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+上になぞる {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im zm","book":[1004,827],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+無い .y-up
+全画面へ 2500 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im zm","book":[1004,827],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+全画面へ 3000 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im zm","book":[1004,827],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+全画面へ 5000 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im zm","book":[1004,827],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+縦 {"dvh":863,"svh":863,"lvh":863,"ins":863,"yh":863,"vv":863,"sy":0,"iw":412,"ih":863,"scr":"412x915","fs":true,"y":"y nar","book":[404,332],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+warning 向き 頼む landscape 76 portrait-primary 412x915 412x863 false true
+warning 向き できた 150 portrait-primary 412x915 412x863 false true
+warning 向き resize 418 landscape-primary 915x412 863x412 true true
+warning 向き mq change 418 landscape-primary 915x412 863x412 true true
+warning 向き orientation change 513 landscape-primary 915x412 863x412 true true
+横にする 0 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im","book":[500,412],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+全画面をやめる {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im zm","book":[1004,827],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+無い .y-turn
+横にする 1 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im zm","book":[1004,827],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+warning 向き resize 27682 portrait-primary 412x915 412x863 false true
+warning 向き mq change 27682 portrait-primary 412x915 412x863 false true
+warning 向き orientation change 27747 portrait-primary 412x915 412x863 false true
+向きだけ戻す {"dvh":863,"svh":863,"lvh":863,"ins":863,"yh":863,"vv":863,"sy":0,"iw":412,"ih":863,"scr":"412x915","fs":true,"y":"y nar","book":[404,332],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+warning 向き 頼む landscape 33692 portrait-primary 412x915 412x863 false true
+warning 向き できた 33767 portrait-primary 412x915 412x863 false true
+warning 向き resize 34060 landscape-primary 915x412 863x412 true true
+warning 向き mq change 34060 landscape-primary 915x412 863x412 true true
+warning 向き orientation change 34077 landscape-primary 915x412 863x412 true true
+横にすると…を押す {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im","book":[500,412],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+戻す {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im zm","book":[1004,827],"up":false,"no":"2 / 10"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+本 {"dvh":412,"svh":412,"lvh":412,"ins":412,"yh":412,"vv":412,"sy":0,"iw":863,"ih":412,"scr":"915x412","fs":true,"y":"y wide im sh","book":[516,412],"up":false,"no":"1 / 40"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+warning 向き mq change 63107 landscape-primary 915x412 863x412 true true
+warning 向き resize 63665 landscape-primary 915x412 863x360 true false
+warning 向き fullscreenchange 64294 landscape-primary 915x412 863x360 true false
+印刷の窓まで 5.708 秒 mCurrentFocus=Window{1e50a8e u0 com.android.printspooler/com.android.printspooler.ui.PrintActivity}
+warning 向き resize 64581 portrait-primary 412x915 412x863 false false
+warning 向き mq change 64582 portrait-primary 412x915 412x863 false false
+warning 向き orientation change 64849 portrait-primary 412x915 412x782 false false
+warning 向き resize 65318 portrait-primary 412x915 412x782 false false
+印刷をやめた後 {"dvh":782,"svh":782,"lvh":839,"ins":782,"yh":782,"vv":782,"sy":0,"iw":412,"ih":782,"scr":"412x915","fs":false,"y":"y nar","book":[404,646],"up":false,"no":"1 / 40"} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+オリジナル {"dvh":782,"svh":782,"lvh":839,"ins":782,"yh":null,"vv":782,"sy":0,"iw":412,"ih":782,"scr":"412x915","fs":false,"y":null,"book":null,"up":null,"no":null} mCurrentFocus=Window{a521c79 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+10.485 秒 94%
+両方の印刷の窓まで 12.662 秒 mCurrentFocus=Window{ba6d37a u0 com.android.printspooler/com.android.printspooler.ui.PrintActivity}
