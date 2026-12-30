@@ -1,0 +1,187 @@
+26.7.3
+Xcode 26.6
+iOS26.5_iPad_(A16) http://localhost:8000/ja/
+KEKKA a1 tap any 本 (98.0, 102.0, 49.0, 43.0)
+KEKKA a1 at 3 実 3.839988946914673
+KEKKA a1 tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA a1 at 2 実 2.4933170080184937
+KEKKA a1 tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA a1 at 3 実 3.514615058898926
+S ?a1 79989 html fw js ios
+S ?a1 77287 html fw
+S ?a1 80851 DOMContentLoaded 
+S ?a1 80988 load 
+S ?a1 81293 pageshow 
+S ?a1 81538 html js ios
+S ?a1 285686 focus 
+S ?a1 285472 pointerup 本
+S ?a1 285683 focus 
+S ?a1 285466 touchstart 本
+S ?a1 285366 pointerdown 本
+S ?a1 285473 touchend 本
+S ?a1 285702 mousedown 本
+S ?a1 285697 mouseover 本
+S ?a1 285705 click 本 123,38
+S ?a1 285799 html js ios yomu
+S ?a1 295651 pointerdown オリジナル
+S ?a1 295660 touchstart オリジナル
+S ?a1 295701 pointerup オリジナル
+S ?a1 295702 touchend オリジナル
+S ?a1 295707 mouseover オリジナル
+S ?a1 295710 mousedown オリジナル
+S ?a1 295715 click オリジナル 38,28
+S ?a1 295840 html js ios
+S ?a1 295918 popstate 
+S ?a1 308529 pointerdown 絵本
+S ?a1 308530 touchstart 絵本
+S ?a1 308583 pointerup 絵本
+S ?a1 308584 touchend 絵本
+S ?a1 308588 mouseover 絵本
+S ?a1 308589 mousedown 絵本
+S ?a1 308593 click 絵本 173,38
+S ?a1 308604 html js ios yomu
+KEKKA a2 tap any 本 (65.0, 93.0, 46.0, 42.0)
+KEKKA a2 at 3 実 3.2799819707870483
+KEKKA a2 tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA a2 at 2 実 2.4014689922332764
+KEKKA a2 tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA a2 at 3 実 3.4325159788131714
+S ?a2 21548 html fw
+S ?a2 23951 html fw js ios
+S ?a2 24872 DOMContentLoaded 
+S ?a2 25095 load 
+S ?a2 25460 pageshow 
+S ?a2 25653 html js ios
+S ?a2 91932 pagehide 
+S ?a2 91939 vis hidden
+KEKKA a3 tap any 本 (65.0, 93.0, 46.0, 42.0)
+KEKKA a3 at 3 実 3.2941919565200806
+KEKKA a3 tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA a3 at 2 実 2.3437119722366333
+KEKKA a3 tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA a3 at 3 実 3.4824730157852173
+S ?a3 183 html fw
+S ?a3 1209 html fw js ios
+S ?a3 1545 DOMContentLoaded 
+S ?a3 1693 load 
+S ?a3 2047 pageshow 
+S ?a3 2318 html js ios
+S ?a3 75240 pagehide 
+S ?a3 75244 vis hidden
+KEKKA a4 tap any 本 (65.0, 93.0, 46.0, 42.0)
+KEKKA a4 at 3 実 3.3222960233688354
+KEKKA a4 tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA a4 at 2 実 2.527361035346985
+KEKKA a4 tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA a4 at 3 実 3.691678047180176
+S ?a4 67 html fw
+S ?a4 560 html fw js ios
+S ?a4 837 DOMContentLoaded 
+S ?a4 1450 load 
+S ?a4 1683 pageshow 
+S ?a4 1875 html js ios
+S ?a4 83015 pagehide 
+S ?a4 83017 vis hidden
+KEKKA a5 tap any 本 (65.0, 93.0, 46.0, 42.0)
+KEKKA a5 at 3 実 3.2156100273132324
+KEKKA a5 tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA a5 at 2 実 2.3008159399032593
+KEKKA a5 tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA a5 at 3 実 3.5799540281295776
+S ?a5 302 html fw
+S ?a5 1183 html fw js ios
+S ?a5 1684 DOMContentLoaded 
+S ?a5 1813 load 
+S ?a5 2142 pageshow 
+S ?a5 2395 html js ios
+KEKKA a6 tap any 本 (65.0, 93.0, 46.0, 42.0)
+KEKKA a6 at 3 実 3.390213966369629
+KEKKA a6 tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA a6 at 2 実 2.82172691822052
+KEKKA a6 tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA a6 at 3 実 3.649595022201538
+S ?a6 244 html fw
+S ?a6 1488 html fw js ios
+S ?a6 1767 DOMContentLoaded 
+S ?a6 2196 load 
+S ?a6 2523 pageshow 
+S ?a6 2844 html js ios
+S ?a6 69518 pagehide 
+S ?a6 69600 vis hidden
+KEKKA b tap any 本 (65.0, 93.0, 46.0, 42.0)
+KEKKA b at 2.5 実 2.8387789726257324
+KEKKA b tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA b at 1.5 実 1.9330410957336426
+KEKKA b tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA b at 2.5 実 3.4726428985595703
+KEKKA b tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA b at 1.5 実 1.9034100770950317
+KEKKA b tap any 本 (98.0, 102.0, 49.0, 43.0)
+KEKKA b at 2.5 実 2.840098023414612
+KEKKA b tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA b at 1.5 実 1.790457010269165
+KEKKA b tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA b at 2.5 実 2.9776530265808105
+KEKKA b tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA b at 1.5 実 2.975172996520996
+KEKKA b tap any 本 (98.0, 102.0, 49.0, 43.0)
+KEKKA b at 2.5 実 2.839560031890869
+KEKKA b tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA b at 1.5 実 1.8974640369415283
+KEKKA b tap any 絵本 (148.0, 102.0, 49.0, 43.0)
+KEKKA b at 2.5 実 3.085651993751526
+KEKKA b tap any オリジナル (15.0, 93.0, 46.0, 42.0)
+KEKKA b at 1.5 実 1.8631609678268433
+KEKKA b at 0.1 実 2.1140259504318237
+S ?b 492 html fw
+S ?b 1670 html fw js ios
+S ?b 1880 DOMContentLoaded 
+S ?b 2057 load 
+S ?b 2883 pageshow 
+S ?b 3072 html js ios
+S ?b 108583 pagehide 
+S ?b 108629 vis hidden
+KEKKA t_hon tap any 本 (98.0, 102.0, 49.0, 43.0)
+KEKKA t_hon at 3 実 3.6345549821853638
+KEKKA t_hon at 1.8 実 2.2087090015411377
+KEKKA t_hon at 1.8 実 2.2138930559158325
+KEKKA t_hon maybe button メニュー 無い
+KEKKA t_hon at 0.8 実 5.509374022483826
+KEKKA t_hon tap button ページ一覧 3 / 40 (594.0, 1116.0, 100.0, 40.0)
+KEKKA t_hon at 2.5 実 2.8619619607925415
+KEKKA t_hon tap button ページ 9 半径１メートルの円の中 (176.0, 1448.0, 147.0, 248.0)
+KEKKA t_hon at 2.5 実 2.953716993331909
+KEKKA t_hon tap button 元のページに戻る 3 (12.0, 1058.0, 62.0, 44.0)
+KEKKA t_hon at 2.5 実 2.8756539821624756
+KEKKA t_hon pinch 2 (0.0, 0.0, 820.0, 1180.0)
+KEKKA t_hon at 1.5 実 1.8052910566329956
+KEKKA t_hon at 1.2 実 1.5543960332870483
+KEKKA t_hon at 1.2 実 1.4605588912963867
+KEKKA t_hon at 2.5 実 2.8113540410995483
+KEKKA t_hon pinch 0.3 (0.0, 0.0, 820.0, 1180.0)
+KEKKA t_hon at 1.5 実 1.7845569849014282
+KEKKA u_ehon tap any 絵本 (115.0, 93.0, 46.0, 42.0)
+KEKKA u_ehon at 3.5 実 3.9113669395446777
+KEKKA u_ehon at 2 実 2.6697970628738403
+KEKKA u_ehon at 2 実 2.405711054801941
+KEKKA u_ehon tap button ページ一覧 2 / 10 (594.0, 1116.0, 100.0, 40.0)
+KEKKA u_ehon at 3 実 3.6055999994277954
+KEKKA u_ehon tap button ページ 4 (283.0, 403.0, 254.0, 230.0)
+KEKKA u_ehon at 3 実 3.5591070652008057
+KEKKA u_ehon tap button 元のページに戻る 2 (12.0, 1058.0, 61.0, 44.0)
+KEKKA u_ehon at 2.5 実 2.929581046104431
+KEKKA u_ehon tap any 拡大 (708.0, 1117.0, 43.0, 38.0)
+KEKKA u_ehon at 2 実 2.4474968910217285
+KEKKA u_ehon at 3 実 3.6725929975509644
+KEKKA u_ehon at 3 実 3.5197219848632812
+KEKKA u_ehon tap any 拡大 (708.0, 1117.0, 43.0, 38.0)
+KEKKA u_ehon at 1.5 実 1.9152940511703491
+KEKKA u_ehon at 3 実 3.4013540744781494
+KEKKA u_ehon maybe button メニュー 無い
+KEKKA u_ehon at 0.8 実 6.1112459897994995
+KEKKA u_ehon tap any 拡大 (1068.0, 757.0, 43.0, 38.0)
+KEKKA u_ehon at 2 実 2.3238680362701416
+KEKKA u_ehon at 3 実 3.39490807056427
+KEKKA u_ehon pinch 0.3 (0.0, 0.0, 1180.0, 820.0)
+KEKKA u_ehon at 1.5 実 1.903035044670105
+KEKKA u_ehon at 2.5 実 2.968209981918335
