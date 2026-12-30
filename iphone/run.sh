@@ -22,7 +22,7 @@ okiru; xcrun simctl spawn $ID defaults write -g AppleLanguages -array ja-JP; xcr
 which xcodegen >/dev/null || brew install xcodegen >/dev/null 2>&1
 xcodegen generate -q; xcodebuild build-for-testing -project Tap.xcodeproj -scheme UI -destination "id=$ID" -derivedDataPath dd -quiet 2>&1 | tail -20
 # 起動したての試験機は、裏の仕事で機械がいっぱいで、初めのページが60秒で「サーバが応答を停止しています」になる事がある（2026-12-31、iOS 26.5）。混み具合が下がるのを見てから始める（長くて6分）
-for i in $(seq 36); do l=$(sysctl -n vm.loadavg | awk '{print int($2)}'); [ "$l" -lt 6 ] && break; sleep 10; done; echo "混み具合 $l（$((i*10-10))秒待った）" | tee -a "$O/log.txt"
+for i in $(seq 36); do l=$(sysctl -n vm.loadavg | awk '{print int($2)}'); [ "$l" -lt 6 ] && break; sleep 10; done; echo "混み具合 ${l}、待った秒 $((i*10-10))" | tee -a "$O/log.txt"
 go() { # 印 動きの並び（UI/t.swift の STEPS）
   xcrun simctl openurl $ID "$U"; sleep ${WAIT:-15}
   TEST_RUNNER_TAG=$1 TEST_RUNNER_STEPS="$2" TEST_RUNNER_OUT=$O xcodebuild test-without-building -project Tap.xcodeproj -scheme UI -destination "id=$ID" -derivedDataPath dd 2>&1 | tee /tmp/xt.txt | grep -E "KEKKA|error: -" | cut -c1-900 | tee -a "$O/log.txt"; [ ${PIPESTATUS[0]} = 0 ] && return; DAME="$DAME $1"
