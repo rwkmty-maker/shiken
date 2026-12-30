@@ -10,4 +10,4 @@ P
 ( cd /tmp/osu && python3 -m http.server 8124 >/dev/null 2>/tmp/osu.txt & ); sleep 1; WAIT=${WAIT:-15}
 kiroku() { python3 -c "
 import re,urllib.parse
-for m in re.finditer(r'GET /S\?(\S+)',open('/tmp/osu.txt').read()): print('S',urllib.parse.unquote(m.group(1)))" | grep "^S ?$1 " | cut -c1-160 >> "$O/log.txt"; }
+for m in re.finditer(r'GET /S\?(\S+)',open('/tmp/osu.txt').read()): print('S',urllib.parse.unquote(m.group(1)))" | grep "^S ?$1 " | cut -c1-200 >> "$O/log.txt"; }
