@@ -1,0 +1,29 @@
+26.7.3
+Xcode 26.6
+iOS26.5_iPhone_17 http://localhost:8000/ja/
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:8: error: -[UI.T testSteps] : Failed to launch com.apple.mobilesafari: Timed out attempting to launch app.
+KEKKA u_ehon tap any 絵本 (127.0, 76.0, 46.0, 42.0)
+KEKKA u_ehon at 3.5 実 4.1001880168914795
+KEKKA u_ehon at 2 実 2.2854949235916138
+KEKKA u_ehon at 2 実 2.2535250186920166
+KEKKA u_ehon tap button ページ一覧 2 / 10 (263.0, 730.0, 77.0, 40.0)
+KEKKA u_ehon at 3 実 3.2735390663146973
+KEKKA u_ehon tap button ページ 4 (16.0, 500.0, 178.0, 168.0)
+KEKKA u_ehon at 3 実 3.3406749963760376
+KEKKA u_ehon tap button 元のページに戻る 2 (12.0, 670.0, 61.0, 44.0)
+KEKKA u_ehon at 2.5 実 2.782281994819641
+KEKKA u_ehon tap any 拡大 (348.0, 731.0, 42.0, 38.0)
+KEKKA u_ehon at 2 実 2.261970043182373
+KEKKA u_ehon at 3 実 3.266137957572937
+KEKKA u_ehon at 3 実 3.2479779720306396
+KEKKA u_ehon tap any 拡大 (348.0, 731.0, 42.0, 38.0)
+KEKKA u_ehon at 1.5 実 1.9420820474624634
+KEKKA u_ehon at 3 実 3.2856310606002808
+KEKKA u_ehon maybe button メニュー (72.0, 341.0, 91.0, 34.0)
+KEKKA u_ehon at 0.8 実 1.0993530750274658
+KEKKA u_ehon tap any 拡大 (758.0, 339.0, 42.0, 38.0)
+KEKKA u_ehon at 2 実 2.268370032310486
+KEKKA u_ehon at 3 実 3.2430859804153442
+KEKKA u_ehon pinch 0.3 (0.0, 0.0, 874.0, 402.0)
+KEKKA u_ehon at 1.5 実 1.7717750072479248
+KEKKA u_ehon at 2.5 実 2.7232699394226074
