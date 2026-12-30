@@ -40,4 +40,4 @@ jobs:
       - if: always()
         run: |
           E=; [ "$GITHUB_REF_NAME" = main ] || E=$GITHUB_REF_NAME-; B=out-${E}android$KIND; mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=a -c user.email=a@example.invalid commit -qm kekka
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out-android$KIND
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"
