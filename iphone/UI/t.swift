@@ -15,7 +15,7 @@ final class T: XCTestCase {
       switch w[0] {
       case "tap", "maybe":   // 同じ名前の物が重なっている時（読む画面・小窓の下の、元のページのボタン）は、押せる物のうち最後（一番上）を。maybe は、2秒待って無ければ何もしない
         let q = w[1] == "any" ? s.webViews.descendants(matching: .any).matching(NSPredicate(format: "label == %@", w[2])) : (w[1] == "button" ? s.webViews.buttons : s.webViews.links).matching(NSPredicate(format: "label == %@", w[2]))
-        let ok = q.firstMatch.waitForExistence(timeout: w[0] == "maybe" ? 2 : 40); if !ok { print("KEKKA", tag, step, "無い"); if w[0] == "tap" { shot("nai") }; continue }
+        let ok = q.firstMatch.waitForExistence(timeout: w[0] == "maybe" ? 2 : 40); if !ok { print("KEKKA", tag, step, "無い"); if w[0] == "tap" { shot("nai"); XCTFail("\(tag) \(step) が無い") }; continue }
         let el = q.allElementsBoundByIndex.last { $0.exists && $0.isHittable } ?? q.firstMatch; print("KEKKA", tag, step, "\(el.frame)")
         // 画面の外の物は tap() が巻いてから押す。画面の中にあるのに「押せない」と出る時（前に開いたタブの物が重なる時）は、その場所をタップする
         if el.isHittable || !s.frame.contains(el.frame) { el.tap() } else { let f = el.frame; s.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: f.midX - s.frame.minX, dy: f.midY - s.frame.minY)).tap() }
@@ -30,7 +30,9 @@ final class T: XCTestCase {
       case "app": XCUIApplication(bundleIdentifier: w[1]).activate(); t = Date()
       case "point": at(Double(w[1])!, Double(w[2])!).tap(); t = Date()
       case "swipe": let (a, b) = w[1] == "left" ? (at(0.85, 0.55), at(0.15, 0.55)) : w[1] == "right" ? (at(0.15, 0.55), at(0.85, 0.55)) : w[1] == "up" ? (at(0.5, 0.75), at(0.5, 0.25)) : (at(0.5, 0.35), at(0.5, 0.8)); a.press(forDuration: 0.03, thenDragTo: b); t = Date()
-      case "pinch": s.webViews.firstMatch.pinch(withScale: Double(w[1])!, velocity: 2); t = Date()
+      case "pinch":   // pinch 倍率 ［物の名前］。縮める時の指は、物の両端から始まる。名前が無いとページの枠の角（Safari の棒の下）から始まり、Safari のタブの一覧が開く事がある
+        let pe = w.count > 2 ? s.webViews.descendants(matching: .any).matching(NSPredicate(format: "label == %@", w[2])).firstMatch : s.webViews.firstMatch; print("KEKKA", tag, step, "\(pe.frame)")
+        pe.pinch(withScale: Double(w[1])!, velocity: Double(w[1])! < 1 ? -2 : 2); t = Date()
       case "turn": XCUIDevice.shared.orientation = w[1] == "landscape" ? .landscapeLeft : .portrait; t = Date()
       case "at": let d = Double(w[1])! - Date().timeIntervalSince(t); if d > 0 { Thread.sleep(forTimeInterval: d) }; shot(w[1]); print("KEKKA", tag, step, "実", Date().timeIntervalSince(t))
       case "log": for e in s.webViews.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'S '")).allElementsBoundByIndex where e.label.count > 9 { print("KEKKA", tag, "log", e.label) }

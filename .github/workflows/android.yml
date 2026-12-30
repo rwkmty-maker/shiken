@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: |
-          git clone -q --depth 1 -b page "https://github.com/${{ github.repository }}" /tmp/kp && cd /tmp/kp/page && (nohup python3 -m http.server 8000 >/tmp/http.txt 2>&1 &)
+          P=page; [ "$GITHUB_REF_NAME" = main ] || P=page-$GITHUB_REF_NAME; git clone -q --depth 1 -b $P "https://github.com/${{ github.repository }}" /tmp/kp && cd /tmp/kp/page && (nohup python3 -m http.server 8000 >/tmp/http.txt 2>&1 &)
           sleep 3; curl -sI http://localhost:8000/ja/ | head -1
       - uses: actions/setup-node@v7
         with: { node-version: '22' }
@@ -39,5 +39,5 @@ jobs:
           script: bash android/run.sh
       - if: always()
         run: |
-          mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b out-android$KIND; git add out; git -c user.name=a -c user.email=a@example.invalid commit -qm kekka
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out-android$KIND
+          E=; [ "$GITHUB_REF_NAME" = main ] || E=$GITHUB_REF_NAME-; B=out-${E}android$KIND; mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=a -c user.email=a@example.invalid commit -qm kekka
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"

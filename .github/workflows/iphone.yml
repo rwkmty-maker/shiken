@@ -7,21 +7,22 @@ on:
       kind: { description: "動きの並び（iphone/<名前>.sh）。空白で区切る", default: "hyouji r339" }
       url: { description: "開くページ。http://localhost:8000/ なら枝 page の物", default: "http://localhost:8000/ja/" }
       os: { description: "macos-26 か macos-15", default: "macos-26" }
+      ios: { description: "iOS の版を選ぶ時だけ（例 26）。macos-15 で iOS 26 を使う時に", default: "" }
 permissions: { contents: write }
 jobs:
   t:
     strategy: { fail-fast: false, matrix: { dev: "${{ fromJSON(inputs.devs) }}" } }
     runs-on: ${{ inputs.os }}
     timeout-minutes: 45
-    env: { U: "${{ inputs.url }}", OS: "${{ inputs.os }}", KIND: "${{ inputs.kind }}", DEV: "${{ matrix.dev }}" }
+    env: { U: "${{ inputs.url }}", OS: "${{ inputs.os }}", IOS: "${{ inputs.ios }}", KIND: "${{ inputs.kind }}", DEV: "${{ matrix.dev }}" }
     steps:
       - uses: actions/checkout@v6
       - run: |
           sudo systemsetup -settimezone Asia/Tokyo >/dev/null 2>&1; date
-          git clone -q --depth 1 -b page "https://github.com/${{ github.repository }}" /tmp/kp && cd /tmp/kp/page && (nohup python3 -m http.server 8000 >/tmp/http.txt 2>&1 &)
+          P=page; [ "$GITHUB_REF_NAME" = main ] || P=page-$GITHUB_REF_NAME; git clone -q --depth 1 -b $P "https://github.com/${{ github.repository }}" /tmp/kp && cd /tmp/kp/page && (nohup python3 -m http.server 8000 >/tmp/http.txt 2>&1 &)
           sleep 3; curl -sI http://localhost:8000/ja/ | head -1
       - run: bash iphone/run.sh
       - if: always()
         run: |
-          B=out-iphone-$(echo "$DEV" | tr -cd 'A-Za-z0-9')-$OS; mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=mac -c user.email=mac@example.invalid commit -qm kekka
+          E=; [ "$GITHUB_REF_NAME" = main ] || E=$GITHUB_REF_NAME-; B=out-${E}iphone-$(echo "$DEV" | tr -cd 'A-Za-z0-9')-$OS; mkdir -p out /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b "$B"; git add out; git -c user.name=mac -c user.email=mac@example.invalid commit -qm kekka
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"
