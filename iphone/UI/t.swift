@@ -15,7 +15,7 @@ final class T: XCTestCase {
       switch w[0] {
       case "tap", "maybe":   // 同じ名前の物が重なっている時（読む画面・小窓の下の、元のページのボタン）は、押せる物のうち最後（一番上）を。maybe は、2秒待って無ければ何もしない
         let q = w[1] == "any" ? s.webViews.descendants(matching: .any).matching(NSPredicate(format: "label == %@", w[2])) : (w[1] == "button" ? s.webViews.buttons : s.webViews.links).matching(NSPredicate(format: "label == %@", w[2]))
-        let ok = q.firstMatch.waitForExistence(timeout: w[0] == "maybe" ? 2 : 40); if !ok { print("KEKKA", tag, step, "無い"); if w[0] == "tap" { shot("nai") }; continue }
+        let ok = q.firstMatch.waitForExistence(timeout: w[0] == "maybe" ? 2 : 40); if !ok { print("KEKKA", tag, step, "無い"); if w[0] == "tap" { shot("nai"); XCTFail("\(tag) \(step) が無い") }; continue }
         let el = q.allElementsBoundByIndex.last { $0.exists && $0.isHittable } ?? q.firstMatch; print("KEKKA", tag, step, "\(el.frame)")
         // 画面の外の物は tap() が巻いてから押す。画面の中にあるのに「押せない」と出る時（前に開いたタブの物が重なる時）は、その場所をタップする
         if el.isHittable || !s.frame.contains(el.frame) { el.tap() } else { let f = el.frame; s.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: f.midX - s.frame.minX, dy: f.midY - s.frame.minY)).tap() }
