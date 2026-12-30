@@ -1,0 +1,26 @@
+name: Windows のウイルス検査が html を調べる時間
+# page の枝の html（試験の物）を、Microsoft Defender で1つずつ調べて、時間を出す。入れ物だけを <template> に替えた物・外した物も並べて測る
+on:
+  workflow_dispatch: {}
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with: { ref: page, path: p }
+      - shell: pwsh
+        run: |
+          mkdir out | Out-Null
+          python -c "import re;s=open('p/page/ja/index.html',encoding='utf-8',newline='').read();w=lambda n,t:open(n,'w',encoding='utf-8',newline='').write(t);w('style.html',s);w('template.html',re.sub(r'<style type=.text/plain. id=.(k[\w-]*).>([^<]*)</style>',r'<template id=\1>\2</template>',s));w('nashi.html',re.sub(r'<style type=.text/plain. id=.(k[\w-]*).>([^<]*)</style>','',s))"
+          foreach($x in (Get-MpPreference).ExclusionPath){ Remove-MpPreference -ExclusionPath $x }
+          Set-MpPreference -DisableRealtimeMonitoring $false -DisableIOAVProtection $false -DisableBehaviorMonitoring $false -DisableScriptScanning $false -DisableArchiveScanning $false
+          Start-Sleep 5; "開く時の検査 $((Get-MpComputerStatus).RealTimeProtectionEnabled) 版 $((Get-MpComputerStatus).AMProductVersion)" | Tee-Object -Append out/kekka.txt
+          $mp=(Get-ChildItem "$env:ProgramData\Microsoft\Windows Defender\Platform\*\MpCmdRun.exe","$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -ErrorAction SilentlyContinue | Select-Object -First 1).FullName
+          foreach($i in 1,2,3){ foreach($f in 'style.html','template.html','nashi.html'){ $g="$i-$f"; Copy-Item $f $g; Add-Content $g "<!-- $i $(Get-Random) -->"; $full=(Resolve-Path $g).Path; $t=Measure-Command { & $mp -Scan -ScanType 3 -File $full -DisableRemediation 2>&1 | Out-Null }; "検査 {0} {1:N0} バイト {2:N2} 秒" -f $g,(Get-Item $g).Length,$t.TotalSeconds | Tee-Object -Append out/kekka.txt } }
+      - if: always()
+        shell: bash
+        run: |
+          mkdir -p /tmp/k; cp -R out /tmp/k/; cd /tmp/k; git init -q -b out-windows; git add out; git -c user.name=w -c user.email=w@example.invalid commit -qm kekka
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out-windows
