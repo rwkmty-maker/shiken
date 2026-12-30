@@ -1,7 +1,7 @@
 import XCTest
 /* 本物の Safari の画面を、本当にタップ・なぞりする。STEPS：「;」で区切った動きの並び（rev.334）
      tap link|button|any 読み上げ名 ／ maybe（あれば押す）／ naka（名前の物の真ん中の場所を押す。読む画面が自分で90度回して見せている時は、中の物が「押せる場所を計算できない」と出て tap が使えない）／ sheet 字|字（共有の窓の中）／ allow（許可の窓）／ app 印（ほかのアプリを前に）／ point 横 縦（0〜1 の場所をタップ）／ swipe left|right|up|down ／ pinch 倍率 ／ turn landscape|portrait ／ at 秒（前の動きからの秒で撮る）
-     log（ページの中の「S 」で始まる字を書き出す）／ tree（ページの外の、窓のボタンと字の名前を書き出す）／ esc（印刷・共有の窓を閉じる） */
+     log（ページの中の「S 」で始まる字を書き出す）／ yomikomi 名前（その物がページに出るまで待つ。時間切れの画面なら、再読み込み）／ tree（ページの外の、窓のボタンと字の名前を書き出す）／ esc（印刷・共有の窓を閉じる） */
 final class T: XCTestCase {
   func testSteps() {
     let env = ProcessInfo.processInfo.environment, tag = env["TAG"]!, out = env["OUT"]!
@@ -39,6 +39,9 @@ final class T: XCTestCase {
         pe.pinch(withScale: Double(w[1])!, velocity: Double(w[1])! < 1 ? -2 : 2); t = Date()
       case "turn": XCUIDevice.shared.orientation = w[1] == "landscape" ? .landscapeLeft : .portrait; t = Date()
       case "at": let d = Double(w[1])! - Date().timeIntervalSince(t); if d > 0 { Thread.sleep(forTimeInterval: d) }; shot(w[1]); print("KEKKA", tag, step, "実", Date().timeIntervalSince(t))
+      case "yomikomi":   // yomikomi 名前：その名前の物がページに出るまで待つ（長くて5分）。「ページを開けません」（混んだ試験機で、初めの読み込みが60秒で時間切れ）が出ていたら、Safari の再読み込みを押す
+        let q = s.webViews.descendants(matching: .any).matching(NSPredicate(format: "label == %@", w[1])).firstMatch, end = Date().addingTimeInterval(300); while !q.exists && Date() < end { let e = s.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "開けません")).firstMatch; if e.exists { let b = s.buttons.matching(NSPredicate(format: "label CONTAINS %@", "再読み込み")).firstMatch; print("KEKKA", tag, "開けません → 再読み込み", b.exists); if b.exists { b.tap() } }; sleep(5) }
+        print("KEKKA", tag, step, q.exists ? "出た" : "出ない"); t = Date()
       case "log": for e in s.webViews.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'S '")).allElementsBoundByIndex where e.label.count > 9 { print("KEKKA", tag, "log", e.label) }
       case "tree":   // 1つずつ聞くと、動いている画面では途中で物が消えて止まるので、写しを1枚とって読む
         var all: [String] = []; func walk(_ e: XCUIElementSnapshot) { if [.button, .cell, .staticText, .navigationBar, .switch, .toggle, .checkBox].contains(e.elementType) && !e.label.isEmpty && !all.contains(e.label) { all.append(e.label) }; e.children.forEach(walk) }

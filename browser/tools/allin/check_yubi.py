@@ -7,7 +7,7 @@ A = [a for a in A if a != BR]
 DIR = os.path.abspath(A[0]) if A and '/' in A[0] else f'{H}/.build/full'
 LANGS = [a for a in A if '/' not in a] or ['ja', 'ar']
 PROB = []
-JS = "\nwindow.__ = { t: {}, P: {} };\n__.sono = (type, id, x, y) => { const el = type === 'pointerdown' ? document.elementFromPoint(x, y) : __.t[id]; if (type === 'pointerdown') __.t[id] = el && el.closest('.y-stage') && !el.closest('.y-turn,.y-up') ? el.closest('.y-stage') : el; if (!el) return;   /* 指を置いた後の知らせは、つかんだ物（紙の置き場）に届く：本物の setPointerCapture と同じ */ const first = type === 'pointerdown' ? !Object.keys(__.P).length : !!(__.P[id] && __.P[id].f); if (type === 'pointerdown') __.P[id] = { f: first };\n  el.dispatchEvent(new PointerEvent(type, { bubbles: true, cancelable: true, composed: true, pointerId: id + 50, pointerType: 'touch', isPrimary: first, clientX: x, clientY: y, button: type === 'pointermove' ? -1 : 0, buttons: type === 'pointerup' ? 0 : 1 }));\n  if (type === 'pointerup') { delete __.P[id]; if (__.moved !== true && el.closest('button')) el.closest('button').dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1, clientX: x, clientY: y })); } };\n__.kami = () => { const y = document.querySelector('.y'), b = y.querySelector('.y-book'), q0 = new DOMMatrix(getComputedStyle(b).transform), m = [0, q0.e, q0.f, q0.a], st = y.querySelector('.y-stage').getBoundingClientRect(), f = [...y.querySelectorAll('.y-s')].filter(e => !e.hasAttribute('data-e') && e.querySelector('canvas')).map(e => { const r = e.getBoundingClientRect(), c = e.querySelector('canvas'), k = e.querySelector('.y-k canvas'), q = k && k.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height, cw: c.width, k: k && { x: q.left, y: q.top, w: q.width, h: q.height, cw: k.width, ch: k.height } }; });\n  return { x: +m[1], y: +m[2], z: +m[3], st: [st.left, st.top, st.width, st.height], f, no: y.querySelector('.y-no').textContent, zm: y.classList.contains('zm'), im: y.classList.contains('im'), sh: y.classList.contains('sh'), gl: !y.querySelector('.y-gl').hidden, wait: y.querySelector('.y-wait').classList.contains('on'), dp: devicePixelRatio }; };\n0;\n"
+JS = "\nwindow.__ = { t: {}, P: {} };\n__.sono = (type, id, x, y, ts) => { const el = type === 'pointerdown' ? document.elementFromPoint(x, y) : __.t[id]; if (type === 'pointerdown') __.t[id] = el && el.closest('.y-stage') && !el.closest('.y-turn,.y-up') ? el.closest('.y-stage') : el; if (!el) return;   /* 指を置いた後の知らせは、つかんだ物（紙の置き場）に届く：本物の setPointerCapture と同じ */ const first = type === 'pointerdown' ? !Object.keys(__.P).length : !!(__.P[id] && __.P[id].f); if (type === 'pointerdown') __.P[id] = { f: first };\n  const v = new PointerEvent(type, { bubbles: true, cancelable: true, composed: true, pointerId: id + 50, pointerType: 'touch', isPrimary: first, clientX: x, clientY: y, button: type === 'pointermove' ? -1 : 0, buttons: type === 'pointerup' ? 0 : 1 }); if (ts) Object.defineProperty(v, 'timeStamp', { value: ts }); el.dispatchEvent(v);\n  if (type === 'pointerup') { delete __.P[id]; if (__.moved !== true && el.closest('button')) el.closest('button').dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1, clientX: x, clientY: y })); } };\n__.kami = () => { const y = document.querySelector('.y'), b = y.querySelector('.y-book'), q0 = new DOMMatrix(getComputedStyle(b).transform), m = [0, q0.e, q0.f, q0.a], st = y.querySelector('.y-stage').getBoundingClientRect(), f = [...y.querySelectorAll('.y-s')].filter(e => !e.hasAttribute('data-e') && e.querySelector('canvas')).map(e => { const r = e.getBoundingClientRect(), c = e.querySelector('canvas'), k = e.querySelector('.y-k canvas'), q = k && k.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height, cw: c.width, k: k && { x: q.left, y: q.top, w: q.width, h: q.height, cw: k.width, ch: k.height } }; });\n  return { x: +m[1], y: +m[2], z: +m[3], st: [st.left, st.top, st.width, st.height], f, no: y.querySelector('.y-no').textContent, zm: y.classList.contains('zm'), im: y.classList.contains('im'), sh: y.classList.contains('sh'), gl: !y.querySelector('.y-gl').hidden, wait: y.querySelector('.y-wait').classList.contains('on'), dp: devicePixelRatio }; };\n0;\n"
 
 def bun(L, k):
     js = 'const {docOf,rt}=require(process.argv[1]);global.Path2D=class{moveTo(){}lineTo(){}bezierCurveTo(){}quadraticCurveTo(){}closePath(){}rect(){}addPath(){}};const {R,T}=rt(docOf(process.argv[2])),L=process.argv[3],k=process.argv[4],D=R.egaku().open(L,k),o={};\n      for(let i=0;i<D.n;i++){const [w,h]=D.size(i);for(const x of w<h?[[0,1]]:[[0,.5],[.5,1]]){const b=D.bun(i,x[0],x[1]);if(b)(o[i]=o[i]||[]).push({...b,x})}}console.log(JSON.stringify(o))'
@@ -19,50 +19,57 @@ class Yubi:
         s.g, s.br, s.P = (g, br, {})
         s.c = g.context.new_cdp_session(g) if br == 'chromium' else None
 
-    def _cdp(s, t, P=None):
-        s.c.send('Input.dispatchTouchEvent', {'type': t, 'touchPoints': [{'x': x, 'y': y, 'id': i, 'radiusX': 8, 'radiusY': 8, 'force': 1} for i, (x, y) in (s.P if P is None else P).items()]})
+    def _cdp(s, t, P=None, ts=None):
+        s.c.send('Input.dispatchTouchEvent', {'type': t, 'timestamp': ts or time.time(), 'touchPoints': [{'x': x, 'y': y, 'id': i, 'radiusX': 8, 'radiusY': 8, 'force': 1} for i, (x, y) in (s.P if P is None else P).items()]})
 
     def oku(s, i, x, y):
         s.P[i] = (x, y)
         s.g.evaluate('__.moved=false') if s.br != 'chromium' else None
         s._cdp('touchStart') if s.c else s.g.evaluate('([i,x,y])=>__.sono("pointerdown",i,x,y)', [i, x, y])
 
-    def ugokasu(s, m):
+    def ugokasu(s, m, ts=None):
         s.P.update(m)
         if s.c:
-            s._cdp('touchMove')
+            s._cdp('touchMove', ts=ts)
         else:
             s.g.evaluate('(m)=>{__.moved=true;for(const [i,x,y] of m)__.sono("pointermove",i,x,y)}', [[i, *q] for i, q in m.items()])
 
-    def hanasu(s, i):
+    def hanasu(s, i, ts=None):
         x, y = s.P.pop(i)
         if s.c:
-            s._cdp('touchEnd', {i: (x, y)} if s.P else {})
+            s._cdp('touchEnd', {i: (x, y)} if s.P else {}, ts)
         else:
             s.g.evaluate('([i,x,y])=>__.sono("pointerup",i,x,y)', [i, x, y])
 
     def nazoru(s, a, b, ms=160, n=10, i=0, hold=0, up=True):
         if not s.c:
             s.P[i] = b
-            s.g.evaluate("async ([i,a,b,ms,n,hold,up])=>{const W=t=>new Promise(r=>setTimeout(r,Math.max(0,t))),t0=performance.now();__.moved=true;__.sono('pointerdown',i,...a);for(let k=1;k<=n;k++){await W(t0+ms*k/n-performance.now());__.sono('pointermove',i,a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n)}if(hold)await W(hold);if(up)__.sono('pointerup',i,...b)}", [i, list(a), list(b), ms, n, hold, up])
+            s.g.evaluate("async ([i,a,b,ms,n,hold,up])=>{const W=t=>new Promise(r=>setTimeout(r,Math.max(0,t))),t0=performance.now();__.moved=true;__.sono('pointerdown',i,...a,t0);for(let k=1;k<=n;k++){await W(t0+ms*k/n-performance.now());__.sono('pointermove',i,a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n,t0+ms*k/n)}if(hold)await W(t0+ms+hold-performance.now());if(up)__.sono('pointerup',i,...b,t0+ms+hold)}", [i, list(a), list(b), ms, n, hold, up])
             if up:
                 s.P.pop(i)
             return
         s.oku(i, *a)
         t0 = time.time()
         for k in range(1, n + 1):
-            s.ugokasu({i: (a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n)})
+            s.ugokasu({i: (a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n)}, t0 + ms / n * (k - 1) / 1000)
             w = ms / n * k / 1000 - (time.time() - t0)
             s.g.wait_for_timeout(max(0, w * 1000))
         if hold:
             s.g.wait_for_timeout(hold)
         if up:
-            s.hanasu(i)
+            s.hanasu(i, t0 + (ms + hold) / 1000)
 
-    def osu(s, x, y):
-        s.oku(0, x, y)
-        s.g.wait_for_timeout(30)
-        s.hanasu(0)
+    def osu(s, x, y, kai=1):
+        if not s.c:
+            s.g.evaluate('async([x,y,q])=>{const t0=performance.now();__.moved=false;for(const [k,t] of q){await new Promise(r=>setTimeout(r,Math.max(0,t0+t-performance.now())));__.sono(k,0,x,y,t0+t)}}', [x, y, [q for i in range(kai) for q in (['pointerdown', i * 120], ['pointerup', i * 120 + 30])]])
+            return
+        t0 = time.time()
+        for i in range(kai):
+            s.P[0] = (x, y)
+            s.g.wait_for_timeout(max(0, (t0 + i * 0.12 - time.time()) * 1000))
+            s._cdp('touchStart', ts=t0 + i * 0.12)
+            s.g.wait_for_timeout(30)
+            s.hanasu(0, t0 + i * 0.12 + 0.03)
 
 def run(p):
     b = getattr(p, BR).launch()
@@ -167,7 +174,7 @@ def run(p):
             want('その後', (q['no'], q['z']), (base, 1))
             Y.nazoru((X(0.95), cy), (X(0.4), cy), 70, 5)
             g.wait_for_timeout(30)
-            Y.nazoru((X(0.3), cy), (X(0.85), cy), 120, 8)
+            Y.nazoru((X(0.12), cy), (X(0.97), cy), 120, 8)
             q = idle()
             want('めくれている途中で逆に引く＝元のページ', q['no'], base)
             for _ in range(3):
@@ -227,6 +234,11 @@ def run(p):
             Y.hanasu(0)
             q = idle(500)
             want('倍率は残る', q['z'], 2.6, 0.05)
+            try:
+                g.wait_for_function("document.querySelector('.y-k canvas')", timeout=20000)
+                q = idle()
+            except Exception:
+                pass
             for f in q['f']:
                 vx0, vx1 = (max(f['x'], sx), min(f['x'] + f['w'], sx + sw))
                 vy0, vy1 = (max(f['y'], sy), min(f['y'] + f['h'], sy + sh))
@@ -306,16 +318,12 @@ def run(p):
             f0 = idle()['f'][-1]
             pt = (cx + 10 * D, cy - 20)
             u = moto(pt, f0)
-            Y.osu(*pt)
-            g.wait_for_timeout(90)
-            Y.osu(*pt)
+            Y.osu(*pt, 2)
             q = idle()
             want('2回押し', q['z'], 2.2, 0.01)
             e = zure(pt, u, q['f'][-1])
             print(f'    {name} 2回押し：押した所のずれ {max(map(abs, e)):.1f}px', flush=True)
-            Y.osu(*pt)
-            g.wait_for_timeout(90)
-            Y.osu(*pt)
+            Y.osu(*pt, 2)
             q = idle()
             want('もう一度で元へ', (q['z'], q['zm']), (1, False))
             f0 = q['f'][-1]
