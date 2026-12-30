@@ -1,12 +1,14 @@
 #!/bin/bash
 # iPhone の試験機を起動し、U のページを Safari で開いて、ボタンを1つずつ本当にタップする（GitHub の Mac の機械から。Mac でも動く）。結果は out/（画像と log.txt）
 mkdir -p out; O=$PWD/out; cd "$(dirname "$0")"
+# IOS=26：macos-15 の機械で、iOS 26 の試験機を使う（macos-26 の機械が空かない時。2026-12-30）。その版の Xcode も要る
+[ -z "$IOS" ] || { X=$(ls -d /Applications/Xcode_"$IOS"*.app | sort -V | tail -1); [ -n "$X" ] || exit 1; export DEVELOPER_DIR=$X/Contents/Developer; }
 { sw_vers -productVersion; xcodebuild -version | head -1; } | tee "$O/log.txt"
 # 機械：DEV（例 "iPhone 17"、"iPhone SE (3rd generation)"、"iPad (A16)"）。その名前の機械が無ければ作る。OS=macos-15 の時は、入っている中で一番古い iOS、ほかは一番新しい iOS
 read ID NAME < <(xcrun simctl list -j | DEV="${DEV:-iPhone 17}" python3 -c "
 import json,os,subprocess,sys
 d=json.load(sys.stdin); want=os.environ['DEV']; v=lambda r:[int(x) for x in r['version'].split('.')]
-rs=sorted([r for r in d['runtimes'] if r['isAvailable'] and r['name'].startswith('iOS')],key=v); r=rs[0 if os.environ.get('OS')=='macos-15' else -1]
+rs=sorted([r for r in d['runtimes'] if r['isAvailable'] and r['name'].startswith('iOS')],key=v); I=os.environ.get('IOS'); rs=[r for r in rs if not I or r['version'].split('.')[0]==I]; r=rs[0 if os.environ.get('OS')=='macos-15' and not I else -1]
 x=[x for x in d['devices'].get(r['identifier'],[]) if x['name']==want]
 if x: u=x[0]['udid']
 else:
