@@ -1,6 +1,6 @@
 import XCTest
 /* 本物の Safari の画面を、本当にタップ・なぞりする。STEPS：「;」で区切った動きの並び（rev.334）
-     tap link|button|any 読み上げ名 ／ maybe（あれば押す）／ sheet 字|字（共有の窓の中）／ allow（許可の窓）／ app 印（ほかのアプリを前に）／ point 横 縦（0〜1 の場所をタップ）／ swipe left|right|up|down ／ pinch 倍率 ／ turn landscape|portrait ／ at 秒（前の動きからの秒で撮る）
+     tap link|button|any 読み上げ名 ／ maybe（あれば押す）／ naka（名前の物の真ん中の場所を押す。読む画面が自分で90度回して見せている時は、中の物が「押せる場所を計算できない」と出て tap が使えない）／ sheet 字|字（共有の窓の中）／ allow（許可の窓）／ app 印（ほかのアプリを前に）／ point 横 縦（0〜1 の場所をタップ）／ swipe left|right|up|down ／ pinch 倍率 ／ turn landscape|portrait ／ at 秒（前の動きからの秒で撮る）
      log（ページの中の「S 」で始まる字を書き出す）／ tree（ページの外の、窓のボタンと字の名前を書き出す）／ esc（印刷・共有の窓を閉じる） */
 final class T: XCTestCase {
   func testSteps() {
@@ -20,6 +20,10 @@ final class T: XCTestCase {
         // 画面の外の物は tap() が巻いてから押す。画面の中にあるのに「押せない」と出る時（前に開いたタブの物が重なる時）は、その場所をタップする
         if el.isHittable || !s.frame.contains(el.frame) { el.tap() } else { let f = el.frame; s.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: f.midX - s.frame.minX, dy: f.midY - s.frame.minY)).tap() }
         t = Date()
+      case "naka":   // 重なっている時は最後（一番上）の、画面の中に入っている物
+        let q = s.webViews.descendants(matching: .any).matching(NSPredicate(format: "label == %@", w[2])); let ok = q.firstMatch.waitForExistence(timeout: w[1] == "maybe" ? 2 : 40)
+        let fs = ok ? q.allElementsBoundByIndex.filter { $0.exists }.map { $0.frame }.filter { $0.width > 1 && s.frame.contains($0) } : []; guard let f = fs.last else { print("KEKKA", tag, step, "無い"); if w[1] != "maybe" { shot("nai"); XCTFail("\(tag) \(step) が無い") }; continue }
+        print("KEKKA", tag, step, "\(f)"); s.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: f.midX - s.frame.minX, dy: f.midY - s.frame.minY)).tap(); t = Date()
       case "sheet":   // 共有の窓の中の、この字を含む物を押す（「|」でどれか）
         // iOS 26 の共有の窓は、別の仕組みで出ていて、セルやボタンとして見つからない事がある。12秒待って無ければ、「@横,縦」（0〜1）の場所を押す
         let ks = step.dropFirst(6).split(separator: "|").map(String.init); var hit = false; let end = Date().addingTimeInterval(12)
