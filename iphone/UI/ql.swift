@@ -12,7 +12,7 @@ final class Q: XCTestCase {
       case "at": let d = Double(w[1])! - Date().timeIntervalSince(t); if d > 0 { Thread.sleep(forTimeInterval: d) }; shot(w[1])
       case "point": at(Double(w[1])!, Double(w[2])!).tap(); t = Date()
       case "yoko":   // 読み上げ名の無い物を、同じ高さにある名前の物を目印に押す：yoko 左からの pt 目印の名前
-        let q = s.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", w[2])).firstMatch, ok = q.waitForExistence(timeout: 20); print("KEKKA", tag, step, ok ? "\(q.frame)" : "無い")
+        let q = s.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", w[2])).allElementsBoundByIndex.first { $0.frame.width > 20 && $0.frame.minY > 40 } ?? s.staticTexts[w[2]], ok = q.waitForExistence(timeout: 20); print("KEKKA", tag, step, ok ? "\(q.frame)" : "無い")
         if ok { s.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: Double(w[1])!, dy: q.frame.midY)).tap() } else { XCTFail(step) }; t = Date()
       case "swipe": let (a, b) = w[1] == "up" ? (at(0.5, 0.75), at(0.5, 0.25)) : (at(0.5, 0.35), at(0.5, 0.85)); a.press(forDuration: 0.05, thenDragTo: b); t = Date()
       case "turn": XCUIDevice.shared.orientation = w[1] == "landscape" ? .landscapeLeft : .portrait; t = Date()
