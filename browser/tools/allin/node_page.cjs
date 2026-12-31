@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path');
 const HOME = path.resolve(__dirname, '../..');
 const ff = f => { const m = { exports: {} }; new Function('module', 'exports', 'define', 'self', fs.readFileSync(f || path.join(HOME, 'node_modules/fflate/umd/index.js'), 'utf8'))(m, m.exports, undefined, undefined); return m.exports; };
-function docOf(f) { const s = fs.readFileSync(f, 'utf8'), blocks = {}; for (const m of s.matchAll(/<style(?: type="text\/plain")? id="(k[\w-]*)">([^<]*)<\/style>/g)) blocks[m[1]] = m[2]; return { s, getElementById: id => (id in blocks ? { textContent: blocks[id] } : null) }; }
+function docOf(f) { const s = fs.readFileSync(f, 'utf8'), blocks = {}; for (const m of s.matchAll(/<style(?: type="text\/plain")? id="(k[\w-]*)">([^<]*)<\/style>/g)) blocks[m[1]] = m[2]; const ns = /<noscript id="nse">([\s\S]*?)<\/noscript>/.exec(s); if (ns) blocks.nse = ns[1]; return { s, getElementById: id => (id in blocks ? { textContent: blocks[id] } : null) }; }
 function rt(doc, over = {}, fflate = ff()) {
   const T = Object.assign(JSON.parse(new TextDecoder().decode(fflate.inflateSync(un7(doc.getElementById('kt').textContent)))), over);
   return { T, ff: fflate, R: new Function('fflate', 'T', 'doc', 'req', T.runtime)(fflate, T, doc, require) };
