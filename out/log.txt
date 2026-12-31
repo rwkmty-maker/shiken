@@ -1,0 +1,133 @@
+26.7.3
+Xcode 26.6
+iOS26.5_iPhone_17 http://localhost:8000/ja/
+混み具合 118、待った秒 350
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y 開けません → 再読み込み false
+KEKKA y yomikomi 本 出ない
+KEKKA y at 2 実 2.3001790046691895
+KEKKA y tap any 本 無い
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:18: error: -[UI.T testSteps] : failed - y tap any 本 が無い
+KEKKA y at 3 実 43.80081307888031
+KEKKA y at 1.6 実 1.8031010627746582
+KEKKA y at 3 実 3.2334669828414917
+KEKKA y at 0.5 実 0.6969959735870361
+KEKKA y at 1 実 1.2067859172821045
+KEKKA y at 5.6 実 5.803707957267761
+KEKKA y at 0.5 実 0.6659929752349854
+KEKKA y at 1 実 1.2025319337844849
+KEKKA y at 5.6 実 5.772943019866943
+KEKKA y at 0.5 実 0.7182939052581787
+KEKKA y at 1.5 実 1.7916280031204224
+KEKKA y at 5.6 実 5.800621032714844
+KEKKA y at 0.5 実 0.7428840398788452
+KEKKA y at 5 実 5.270774006843567
+KEKKA y at 0.5 実 0.7838089466094971
+KEKKA y at 3 実 3.1899819374084473
+KEKKA y tap any 共有 無い
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:18: error: -[UI.T testSteps] : failed - y tap any 共有 が無い
+KEKKA y at 1 実 44.493889927864075
+KEKKA y at 1 実 1.1867200136184692
+KEKKA y tap any 絵本 無い
+/Users/runner/work/shiken/shiken/iphone/UI/t.swift:18: error: -[UI.T testSteps] : failed - y tap any 絵本 が無い
+KEKKA y at 5 実 42.19626200199127
+KEKKA t_hon tap any 本 (77.0, 76.0, 46.0, 42.0)
+KEKKA t_hon at 3 実 3.2874170541763306
+KEKKA t_hon at 1.8 実 1.9646779298782349
+KEKKA t_hon at 1.8 実 1.9628480672836304
+KEKKA t_hon maybe button メニュー (10.0, 739.0, 91.0, 34.0)
+KEKKA t_hon at 0.8 実 0.9547770023345947
+KEKKA t_hon tap button ページ一覧 3 / 40 (314.0, 730.0, 77.0, 40.0)
+KEKKA t_hon at 2.5 実 2.6982589960098267
+KEKKA t_hon tap button ページ 9 半径１メートルの円の中 (144.0, 1112.0, 114.0, 197.0)
+KEKKA t_hon at 2.5 実 2.683380961418152
+KEKKA t_hon tap button 元のページに戻る 3 (12.0, 682.0, 62.0, 44.0)
+KEKKA t_hon at 2.5 実 2.6592170000076294
+KEKKA t_hon pinch 2 (0.0, 0.0, 402.0, 874.0)
+KEKKA t_hon at 1.5 実 1.6641409397125244
+KEKKA t_hon at 1.2 実 1.4157830476760864
+KEKKA t_hon at 1.2 実 1.3315629959106445
+KEKKA t_hon at 2.5 実 2.709291934967041
+KEKKA u_ehon tap any 絵本 (127.0, 76.0, 46.0, 42.0)
+KEKKA u_ehon at 3.5 実 3.9627989530563354
+KEKKA u_ehon at 2 実 2.3515149354934692
+KEKKA u_ehon at 2 実 2.320688009262085
+KEKKA u_ehon tap button ページ一覧 2 / 10 (263.0, 730.0, 77.0, 40.0)
+KEKKA u_ehon at 3 実 3.293297052383423
+KEKKA u_ehon tap button ページ 4 (16.0, 500.0, 178.0, 168.0)
+KEKKA u_ehon at 3 実 3.4361839294433594
+KEKKA u_ehon tap button 元のページに戻る 2 (12.0, 670.0, 61.0, 44.0)
+KEKKA u_ehon at 2.5 実 2.8938980102539062
+KEKKA u_ehon tap any 拡大 (348.0, 731.0, 42.0, 38.0)
+KEKKA u_ehon at 2 実 2.3062719106674194
+KEKKA u_ehon at 3 実 3.2269409894943237
+KEKKA u_ehon at 3 実 3.334046959877014
+KEKKA u_ehon tap any 拡大 (348.0, 731.0, 42.0, 38.0)
+KEKKA u_ehon at 1.5 実 1.872718095779419
+KEKKA u_ehon at 3 実 3.452823042869568
+KEKKA u_ehon maybe button メニュー (72.0, 341.0, 91.0, 34.0)
+KEKKA u_ehon at 0.8 実 1.1843639612197876
+KEKKA u_ehon tap any 拡大 (758.0, 339.0, 42.0, 38.0)
+KEKKA u_ehon at 2 実 2.331405997276306
+KEKKA u_ehon at 3 実 3.4053250551223755
+KEKKA u_ehon maybe button メニュー (72.0, 273.0, 91.0, 34.0)
+KEKKA u_ehon at 0.8 実 1.0856980085372925
+KEKKA u_ehon tap any 拡大 (758.0, 339.0, 42.0, 38.0)
+KEKKA u_ehon at 1.5 実 1.8537440299987793
+KEKKA u_ehon at 2.5 実 2.737560987472534
+だめだった組：��上の「無い」か error の行。写真は撮れた所まで在る）
