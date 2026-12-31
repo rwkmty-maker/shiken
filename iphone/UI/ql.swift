@@ -1,5 +1,5 @@
 import XCTest
-/* クイックルック（受け取ったファイルのプレビュー）で html を見る。FILE：html の場所。STEPS：at 秒（前の動きから待って撮る）／point 横 縦（0〜1）／tap 読み上げ名／swipe up|down／turn landscape|portrait／tree／mae（いま一番前のアプリの名前と、窓のボタン） */
+/* クイックルック（受け取ったファイルのプレビュー）で html を見る。FILE：html の場所。STEPS：at 秒（前の動きから待って撮る）／point 横 縦（0〜1）／tap 読み上げ名／swipe up|down／turn landscape|portrait／tree／basho 名前（その名前を含む物の場所を、押さずに書き出す）／mae（いま一番前のアプリの名前と、窓のボタン） */
 final class Q: XCTestCase {
   func testQL() {
     let env = ProcessInfo.processInfo.environment, tag = env["TAG"]!, out = env["OUT"]!; continueAfterFailure = true
@@ -18,6 +18,8 @@ final class Q: XCTestCase {
       case "turn": XCUIDevice.shared.orientation = w[1] == "landscape" ? .landscapeLeft : .portrait; t = Date()
       case "tap": let k = step.dropFirst(4); let q = s.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", String(k))); let ok = q.firstMatch.waitForExistence(timeout: 20)
         print("KEKKA", tag, step, ok ? "\(q.allElementsBoundByIndex.map { "\($0.elementType.rawValue):\($0.frame)" })" : "無い"); if ok { let f = q.allElementsBoundByIndex.last!.frame; s.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: f.midX, dy: f.midY)).tap() }; t = Date()
+      case "basho": func aruku(_ e: XCUIElementSnapshot) { if e.label.contains(step.dropFirst(6)) { print("KEKKA", tag, "basho", e.label, String(format: "左 %.1f 上 %.1f 幅 %.1f 高さ %.1f", e.frame.minX, e.frame.minY, e.frame.width, e.frame.height)) }; e.children.forEach(aruku) }
+        if let q = try? s.snapshot() { print("KEKKA", tag, "窓", "\(q.frame)"); aruku(q) }
       case "tree": var all: [String] = []; func walk(_ e: XCUIElementSnapshot) { if !e.label.isEmpty && !all.contains(where: { $0.hasSuffix(e.label) }) { all.append("\(e.elementType.rawValue)=\(e.label)") }; e.children.forEach(walk) }
         if let q = try? s.snapshot() { walk(q) }; print("KEKKA", tag, "tree", all.prefix(60).joined(separator: " | "))
       case "mae": let b = XCUIApplication(bundleIdentifier: "com.apple.springboard"), sf = XCUIApplication(bundleIdentifier: "com.apple.mobilesafari"); print("KEKKA", tag, "Safari の状態（4＝前に出ている）", sf.state.rawValue, "窓", s.alerts.allElementsBoundByIndex.map { $0.label }, b.alerts.allElementsBoundByIndex.map { $0.label }, "ボタン", s.alerts.buttons.allElementsBoundByIndex.map { $0.label })
