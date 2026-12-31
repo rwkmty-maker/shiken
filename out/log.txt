@@ -1,0 +1,12 @@
+15.8.3
+Xcode 26.3
+iOS26.2_iPad_(A16) http://localhost:8000/ja/
+混み具合 65、待った秒 350
+KEKKA ql4 窓 (0.0, 0.0, 820.0, 1180.0)
+KEKKA ql4 窓 (0.0, 0.0, 820.0, 1180.0)
+KEKKA ql4 tree 2=App | 9=kokoro, Actions Menu | 9=Share | 9=close
+KEKKA ql4 窓 (0.0, 0.0, 1180.0, 820.0)
+KEKKA ql5 窓 (0.0, 0.0, 820.0, 1180.0)
+KEKKA ql5 窓 (0.0, 0.0, 820.0, 1180.0)
+KEKKA ql5 tree 2=App | 9=kokoro, Actions Menu | 9=Share | 9=close
+KEKKA ql5 窓 (0.0, 0.0, 1180.0, 820.0)
